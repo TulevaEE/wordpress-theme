@@ -3651,3 +3651,7 @@ msgstr "Vaata, kui palju oma maksudest saad taas suunata enda II&nbsp;samba kont
 #: templates/components/second-pillar-246-hero.php
 msgid "The difference is your income tax benefit. <strong>Today is the deadline.</strong>"
 msgstr "Vahe on sinu tulumaksuvõit. <strong>Täna on tähtaeg.</strong>"
+
+#: templates/components/second-pillar-246-hero.php
+msgid "The difference is your income tax benefit."
+msgstr "Vahe on sinu tulumaksuvõit."
