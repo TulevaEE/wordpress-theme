@@ -4,9 +4,13 @@ require_once __DIR__ . '/deadline-calculations.php';
 
 /**
  * Returns the rejoin page's hero lead for the deadline still open at $now: 31 March,
- * 31 July or 30 November. The month contributions start is named in the closing lead.
+ * 31 July or 30 November, or on the deadline day itself that today is the deadline. The month
+ * contributions start is named in the closing lead.
  */
 function get_second_pillar_rejoin_lead(DateTimeInterface $now) {
+    if (is_second_pillar_deadline_day($now)) {
+        return __('See how much of your taxes you can direct into your own II&nbsp;pillar&nbsp;account. <b class="text-highlight text-nowrap">Today is the deadline.</b>', TEXT_DOMAIN);
+    }
     return match ((int) get_next_second_pillar_deadline($now)->format('n')) {
         3 => __('See how much of your taxes you can direct into your own II&nbsp;pillar&nbsp;account. <b class="text-highlight text-nowrap">Deadline 31&nbsp;March.</b>', TEXT_DOMAIN),
         7 => __('See how much of your taxes you can direct into your own II&nbsp;pillar&nbsp;account. <b class="text-highlight text-nowrap">Deadline 31&nbsp;July.</b>', TEXT_DOMAIN),

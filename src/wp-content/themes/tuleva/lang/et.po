@@ -3643,3 +3643,11 @@ msgstr "<strong>II&nbsp;sammas, %1$s&nbsp;aastas:</strong> %2$s tuleb sotsiaalma
 #: templates/second-pillar-rejoin-content.php:255
 msgid "The amounts are in today's money. The I&nbsp;pillar is a promise from the state: its size and indexation depend on future laws. Your II&nbsp;pillar assets are yours, but their value depends on the fund's returns and can also fall. Sources: Social Insurance Board, Statistics Estonia."
 msgstr "Summad on tänases rahas. I&nbsp;sammas on riigi lubadus: selle suurus ja indekseerimine sõltuvad tulevastest seadustest. II&nbsp;samba vara on sinu oma, aga selle väärtus sõltub fondi tootlusest ja võib ka langeda. Allikad: Sotsiaalkindlustusamet, Statistikaamet."
+
+#: helpers/second-pillar-rejoin.php
+msgid "See how much of your taxes you can direct into your own II&nbsp;pillar&nbsp;account. <b class=\"text-highlight text-nowrap\">Today is the deadline.</b>"
+msgstr "Vaata, kui palju oma maksudest saad taas suunata enda II&nbsp;samba kontole. <b class=\"text-highlight text-nowrap\">Täna on tähtaeg.</b>"
+
+#: templates/components/second-pillar-246-hero.php
+msgid "The difference is your income tax benefit. <strong>Today is the deadline.</strong>"
+msgstr "Vahe on sinu tulumaksuvõit. <strong>Täna on tähtaeg.</strong>"
