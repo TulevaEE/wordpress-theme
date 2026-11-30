@@ -51,6 +51,10 @@ final class SecondPillarRejoinTest extends TestCase
                 '2026-04-01 00:00:00',
                 $money . ' <b class="text-highlight text-nowrap">Deadline 31&nbsp;July.</b>',
             ],
+            'on 30 November itself says today is the deadline' => [
+                '2026-11-30 00:00:00',
+                $money . ' <b class="text-highlight text-nowrap">Today is the deadline.</b>',
+            ],
             '1 August applies by November for May' => [
                 '2026-08-01 00:00:00',
                 $money . ' <b class="text-highlight text-nowrap">Deadline 30&nbsp;November.</b>',

@@ -1,4 +1,5 @@
 <?php
+require_once get_template_directory() . '/helpers/deadline-calculations.php';
 /**
  * Hero of the II pillar 2-4-6 landing page: the heading and the monthly contribution
  * calculator. Also shown on the front page through the second_pillar_payment_rate_hero
@@ -10,7 +11,7 @@
     <div class="hero-text">
       <h1><?php _e('Raise your II&nbsp;pillar contribution', TEXT_DOMAIN); ?></h1>
       <p class="dek"><?php _e('For every 100&nbsp;€ you set aside from your pay, 128&nbsp;€ goes into your II&nbsp;pillar.', TEXT_DOMAIN); ?></p>
-      <p class="dek-note"><?php _e('The difference is your income tax benefit. <strong>The deadline is 30&nbsp;November.</strong>', TEXT_DOMAIN); ?></p>
+      <p class="dek-note"><?php if (get_current_time_tallinn()->format('m-d') === '11-30') : // The payment rate deadline day ?><?php _e('The difference is your income tax benefit. <strong>Today is the deadline.</strong>', TEXT_DOMAIN); ?><?php else : ?><?php _e('The difference is your income tax benefit. <strong>The deadline is 30&nbsp;November.</strong>', TEXT_DOMAIN); ?><?php endif; ?></p>
       <?php if (!is_page_template('page_second-pillar-246.php')) : // Elsewhere the landing page's detail is one click away ?>
         <p class="hero-more"><a href="<?php echo esc_url(__('https://tuleva.ee/en/increase-ii-pillar-payments-2/#kalkulaator', TEXT_DOMAIN)); ?>"><?php _e('Find out more', TEXT_DOMAIN); ?></a></p>
       <?php endif; ?>

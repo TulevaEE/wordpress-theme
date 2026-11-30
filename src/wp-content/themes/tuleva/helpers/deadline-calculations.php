@@ -72,6 +72,15 @@ function get_next_second_pillar_deadline(DateTimeInterface $now) {
 }
 
 /**
+ * Whether $now falls on a 2nd pillar deadline day in Tallinn, when text says "today is the
+ * deadline" instead of naming the day.
+ */
+function is_second_pillar_deadline_day(DateTimeInterface $now) {
+    $tallinn_today = DateTimeImmutable::createFromInterface($now)->setTimezone(get_tallinn_timezone())->format('Y-m-d');
+    return get_next_second_pillar_deadline($now)->format('Y-m-d') === $tallinn_today;
+}
+
+/**
  * Returns active 2nd pillar countdown info if within 14 working days of a deadline.
  * Returns ['end_ms' => timestamp, 'deadline_name' => 'Month Day'] or null if no active countdown.
  */
