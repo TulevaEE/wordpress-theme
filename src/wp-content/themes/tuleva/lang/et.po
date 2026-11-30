@@ -3655,3 +3655,7 @@ msgstr "Vahe on sinu tulumaksuvõit. <strong>Täna on tähtaeg.</strong>"
 #: templates/components/second-pillar-246-hero.php
 msgid "The difference is your income tax benefit."
 msgstr "Vahe on sinu tulumaksuvõit."
+
+#: helpers/second-pillar-rejoin.php
+msgid "See how much of your taxes you can direct into your own II&nbsp;pillar&nbsp;account."
+msgstr "Vaata, kui palju oma maksudest saad taas suunata enda II&nbsp;samba kontole."

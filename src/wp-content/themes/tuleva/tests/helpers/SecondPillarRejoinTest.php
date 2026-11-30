@@ -29,7 +29,7 @@ final class SecondPillarRejoinTest extends TestCase
 {
     #[Test]
     #[DataProvider('leadProvider')]
-    public function leadNamesTheDeadlineStillOpenInTallinnHighlighted(
+    public function leadNamesTheDeadlineHighlightedInItsMonth(
         string $now,
         string $expectedLead
     ): void {
@@ -47,21 +47,29 @@ final class SecondPillarRejoinTest extends TestCase
                 '2026-03-30 23:59:00',
                 $money . ' <b class="text-highlight text-nowrap">Deadline 31&nbsp;March.</b>',
             ],
-            '1 April applies by July for January' => [
+            '1 April names no deadline yet' => [
                 '2026-04-01 00:00:00',
+                $money,
+            ],
+            '1 July names the 31 July deadline' => [
+                '2026-07-01 00:00:00',
                 $money . ' <b class="text-highlight text-nowrap">Deadline 31&nbsp;July.</b>',
             ],
             'last minute of 30 November itself says today is the deadline' => [
                 '2026-11-30 23:59:00',
                 $money . ' <b class="text-highlight text-nowrap">Today is the deadline.</b>',
             ],
-            '1 August applies by November for May' => [
+            '1 August names no deadline yet' => [
                 '2026-08-01 00:00:00',
+                $money,
+            ],
+            '1 November names the 30 November deadline' => [
+                '2026-11-01 00:00:00',
                 $money . ' <b class="text-highlight text-nowrap">Deadline 30&nbsp;November.</b>',
             ],
-            '1 December applies by March for September' => [
+            '1 December names no deadline' => [
                 '2026-12-01 00:00:00',
-                $money . ' <b class="text-highlight text-nowrap">Deadline 31&nbsp;March.</b>',
+                $money,
             ],
         ];
     }
