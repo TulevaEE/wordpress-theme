@@ -1038,7 +1038,7 @@ msgid "issued a licence to Tuleva fund manager and controls that our everyday op
 msgstr "andis Tuleva fondivalitsejale tegevusloa ja valvab, et meie igapäevane tegevus vastaks igati nõudmistele."
 
 #: templates/components/modal-security.php:43
-msgid "Swedbank"
+msgid "SEB"
 msgstr ""
 
 #: templates/components/modal-security.php:46
