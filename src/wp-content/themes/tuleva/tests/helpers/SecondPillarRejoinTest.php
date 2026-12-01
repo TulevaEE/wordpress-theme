@@ -29,7 +29,7 @@ final class SecondPillarRejoinTest extends TestCase
 {
     #[Test]
     #[DataProvider('leadProvider')]
-    public function leadNamesTheDeadlineStillOpenInTallinnHighlighted(
+    public function leadNamesTheDeadlineHighlightedInItsMonth(
         string $now,
         string $expectedLead
     ): void {
@@ -40,24 +40,38 @@ final class SecondPillarRejoinTest extends TestCase
 
     public static function leadProvider(): array
     {
-        $money = 'See how much of your taxes you can direct into your own II&nbsp;pillar&nbsp;account.';
+        $march = 'If you withdrew your II&nbsp;pillar money by March 2022, you can rejoin now. Contributions start in September.';
+        $july = 'If you withdrew your II&nbsp;pillar money by July 2022, you can rejoin now. Contributions start in January.';
+        $november = 'If you withdrew your II&nbsp;pillar money by November 2022, you can rejoin now. Contributions start in May.';
 
         return [
-            'last minute of 31 March applies by March for September' => [
-                '2026-03-31 23:59:00',
-                $money . ' <b class="text-highlight text-nowrap">Deadline 31&nbsp;March.</b>',
-            ],
-            '1 April applies by July for January' => [
-                '2026-04-01 00:00:00',
-                $money . ' <b class="text-highlight text-nowrap">Deadline 31&nbsp;July.</b>',
-            ],
-            '1 August applies by November for May' => [
-                '2026-08-01 00:00:00',
-                $money . ' <b class="text-highlight text-nowrap">Deadline 30&nbsp;November.</b>',
-            ],
-            '1 December applies by March for September' => [
+            '1 December names who can rejoin by March and no deadline yet' => [
                 '2026-12-01 00:00:00',
-                $money . ' <b class="text-highlight text-nowrap">Deadline 31&nbsp;March.</b>',
+                $march,
+            ],
+            'day before 31 March highlights the deadline' => [
+                '2027-03-30 23:59:00',
+                $march . ' <b class="text-highlight text-nowrap">Deadline 31&nbsp;March.</b>',
+            ],
+            'last minute of 31 March itself says today is the deadline' => [
+                '2027-03-31 23:59:00',
+                $march . ' <b class="text-highlight text-nowrap">Today is the deadline.</b>',
+            ],
+            '1 April moves on to who can rejoin by July' => [
+                '2027-04-01 00:00:00',
+                $july,
+            ],
+            '1 July highlights the 31 July deadline' => [
+                '2027-07-01 00:00:00',
+                $july . ' <b class="text-highlight text-nowrap">Deadline 31&nbsp;July.</b>',
+            ],
+            '1 August moves on to who can rejoin by November' => [
+                '2027-08-01 00:00:00',
+                $november,
+            ],
+            '1 November highlights the 30 November deadline' => [
+                '2027-11-01 00:00:00',
+                $november . ' <b class="text-highlight text-nowrap">Deadline 30&nbsp;November.</b>',
             ],
         ];
     }
@@ -128,24 +142,22 @@ final class SecondPillarRejoinTest extends TestCase
 
     public static function closingLeadProvider(): array
     {
-        $eligible = '<span class="rejoin-cta-line">If you submitted your withdrawal application by November 2021, you can start saving again from ';
-
         return [
             'last minute of 31 March applies by March for September' => [
-                '2026-03-31 23:59:00',
-                $eligible . 'September.</span><br><span class="rejoin-cta-line">To do that, apply by <b>31&nbsp;March</b>.</span>',
+                '2027-03-31 23:59:00',
+                'Apply by <b>31&nbsp;March</b> and your contributions start in September.',
             ],
             '1 April applies by July for January' => [
-                '2026-04-01 00:00:00',
-                $eligible . 'next January.</span><br><span class="rejoin-cta-line">To do that, apply by <b>31&nbsp;July</b>.</span>',
+                '2027-04-01 00:00:00',
+                'Apply by <b>31&nbsp;July</b> and your contributions start in January.',
             ],
             '1 August applies by November for May' => [
-                '2026-08-01 00:00:00',
-                $eligible . 'next May.</span><br><span class="rejoin-cta-line">To do that, apply by <b>30&nbsp;November</b>.</span>',
+                '2027-08-01 00:00:00',
+                'Apply by <b>30&nbsp;November</b> and your contributions start in May.',
             ],
             '1 December applies by March for September' => [
                 '2026-12-01 00:00:00',
-                $eligible . 'September.</span><br><span class="rejoin-cta-line">To do that, apply by <b>31&nbsp;March</b>.</span>',
+                'Apply by <b>31&nbsp;March</b> and your contributions start in September.',
             ],
         ];
     }

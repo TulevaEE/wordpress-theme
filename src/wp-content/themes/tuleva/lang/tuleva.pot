@@ -9,7 +9,7 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-19T11:21:09+00:00\n"
+"POT-Creation-Date: 2026-12-01T10:21:42+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 
@@ -18,7 +18,7 @@ msgstr ""
 msgid "Tuleva"
 msgstr ""
 
-#: functions.php:32
+#: functions.php:33
 #: helpers/acf/init.php:22
 #: helpers/post-types/init.php:9
 #: widgets/init.php:15
@@ -118,53 +118,75 @@ msgstr ""
 msgid "Comparison index"
 msgstr ""
 
-#: helpers/second-pillar-rejoin.php:11
-msgid "See how much of your taxes you can direct into your own II&nbsp;pillar&nbsp;account. <b class=\"text-highlight text-nowrap\">Deadline 31&nbsp;March.</b>"
+#. translators: %d: the year by whose March the saver withdrew
+#: helpers/second-pillar-rejoin.php:17
+#, php-format
+msgid "If you withdrew your II&nbsp;pillar money by March %d, you can rejoin now. Contributions start in September."
 msgstr ""
 
-#: helpers/second-pillar-rejoin.php:12
-msgid "See how much of your taxes you can direct into your own II&nbsp;pillar&nbsp;account. <b class=\"text-highlight text-nowrap\">Deadline 31&nbsp;July.</b>"
+#. translators: %d: the year by whose July the saver withdrew
+#: helpers/second-pillar-rejoin.php:19
+#, php-format
+msgid "If you withdrew your II&nbsp;pillar money by July %d, you can rejoin now. Contributions start in January."
 msgstr ""
 
-#: helpers/second-pillar-rejoin.php:13
-msgid "See how much of your taxes you can direct into your own II&nbsp;pillar&nbsp;account. <b class=\"text-highlight text-nowrap\">Deadline 30&nbsp;November.</b>"
-msgstr ""
-
-#: helpers/second-pillar-rejoin.php:23
-msgid "<span class=\"rejoin-cta-line\">If you submitted your withdrawal application by November 2021, you can start saving again from September.</span><br><span class=\"rejoin-cta-line\">To do that, apply by <b>31&nbsp;March</b>.</span>"
-msgstr ""
-
-#: helpers/second-pillar-rejoin.php:24
-msgid "<span class=\"rejoin-cta-line\">If you submitted your withdrawal application by November 2021, you can start saving again from next January.</span><br><span class=\"rejoin-cta-line\">To do that, apply by <b>31&nbsp;July</b>.</span>"
+#. translators: %d: the year by whose November the saver withdrew
+#: helpers/second-pillar-rejoin.php:21
+#, php-format
+msgid "If you withdrew your II&nbsp;pillar money by November %d, you can rejoin now. Contributions start in May."
 msgstr ""
 
 #: helpers/second-pillar-rejoin.php:25
-msgid "<span class=\"rejoin-cta-line\">If you submitted your withdrawal application by November 2021, you can start saving again from next May.</span><br><span class=\"rejoin-cta-line\">To do that, apply by <b>30&nbsp;November</b>.</span>"
+msgid "Today is the deadline."
+msgstr ""
+
+#: helpers/second-pillar-rejoin.php:32
+msgid "Deadline 31&nbsp;March."
+msgstr ""
+
+#: helpers/second-pillar-rejoin.php:33
+msgid "Deadline 31&nbsp;July."
 msgstr ""
 
 #: helpers/second-pillar-rejoin.php:34
-msgid "31&nbsp;March"
+msgid "Deadline 30&nbsp;November."
 msgstr ""
 
-#: helpers/second-pillar-rejoin.php:35
-msgid "31&nbsp;July"
+#: helpers/second-pillar-rejoin.php:44
+msgid "Apply by <b>31&nbsp;March</b> and your contributions start in September."
 msgstr ""
 
-#: helpers/second-pillar-rejoin.php:36
-msgid "30&nbsp;November"
+#: helpers/second-pillar-rejoin.php:45
+msgid "Apply by <b>31&nbsp;July</b> and your contributions start in January."
 msgstr ""
 
 #: helpers/second-pillar-rejoin.php:46
+msgid "Apply by <b>30&nbsp;November</b> and your contributions start in May."
+msgstr ""
+
+#: helpers/second-pillar-rejoin.php:55
+msgid "31&nbsp;March"
+msgstr ""
+
+#: helpers/second-pillar-rejoin.php:56
+msgid "31&nbsp;July"
+msgstr ""
+
+#: helpers/second-pillar-rejoin.php:57
+msgid "30&nbsp;November"
+msgstr ""
+
+#: helpers/second-pillar-rejoin.php:67
 msgctxt "until the rejoin deadline"
 msgid "31&nbsp;March"
 msgstr ""
 
-#: helpers/second-pillar-rejoin.php:47
+#: helpers/second-pillar-rejoin.php:68
 msgctxt "until the rejoin deadline"
 msgid "31&nbsp;July"
 msgstr ""
 
-#: helpers/second-pillar-rejoin.php:48
+#: helpers/second-pillar-rejoin.php:69
 msgctxt "until the rejoin deadline"
 msgid "30&nbsp;November"
 msgstr ""
@@ -303,7 +325,7 @@ msgstr ""
 #: templates/child-savings-content.php:37
 #: templates/child-savings-content.php:46
 #: templates/company-savings-content.php:37
-#: templates/components/second-pillar-246-hero.php:51
+#: templates/components/second-pillar-246-hero.php:53
 #: templates/second-pillar-246-content.php:24
 msgid "More information"
 msgstr ""
@@ -1947,75 +1969,83 @@ msgstr ""
 msgid "Less questions"
 msgstr ""
 
-#: templates/components/second-pillar-246-hero.php:11
+#: templates/components/second-pillar-246-hero.php:12
 msgid "Raise your II&nbsp;pillar contribution"
 msgstr ""
 
-#: templates/components/second-pillar-246-hero.php:12
+#: templates/components/second-pillar-246-hero.php:13
 msgid "For every 100&nbsp;€ you set aside from your pay, 128&nbsp;€ goes into your II&nbsp;pillar."
 msgstr ""
 
-#: templates/components/second-pillar-246-hero.php:13
+#: templates/components/second-pillar-246-hero.php:15
+msgid "The difference is your income tax benefit. <strong>Today is the deadline.</strong>"
+msgstr ""
+
+#: templates/components/second-pillar-246-hero.php:15
 msgid "The difference is your income tax benefit. <strong>The deadline is 30&nbsp;November.</strong>"
 msgstr ""
 
 #: templates/components/second-pillar-246-hero.php:15
-#: templates/components/second-pillar-246-hero.php:65
+msgid "The difference is your income tax benefit."
+msgstr ""
+
+#: templates/components/second-pillar-246-hero.php:17
+#: templates/components/second-pillar-246-hero.php:67
 msgid "https://tuleva.ee/en/increase-ii-pillar-payments-2/#kalkulaator"
 msgstr ""
 
-#: templates/components/second-pillar-246-hero.php:15
-#: templates/components/second-pillar-246-hero.php:65
+#: templates/components/second-pillar-246-hero.php:17
+#: templates/components/second-pillar-246-hero.php:67
 msgid "Find out more"
 msgstr ""
 
-#: templates/components/second-pillar-246-hero.php:19
+#: templates/components/second-pillar-246-hero.php:21
 msgid "II pillar tax benefit calculator"
 msgstr ""
 
-#: templates/components/second-pillar-246-hero.php:23
+#: templates/components/second-pillar-246-hero.php:25
 #: templates/second-pillar-246-content.php:16
 #: templates/second-pillar-rejoin-content.php:23
 msgid "Your gross salary"
 msgstr ""
 
-#: templates/components/second-pillar-246-hero.php:27
+#: templates/components/second-pillar-246-hero.php:29
 msgid "Your contribution from gross salary"
 msgstr ""
 
-#: templates/components/second-pillar-246-hero.php:41
+#: templates/components/second-pillar-246-hero.php:43
 #: templates/second-pillar-246-content.php:53
 msgctxt "II pillar 2-4-6 page"
 msgid "From your net salary"
 msgstr ""
 
-#: templates/components/second-pillar-246-hero.php:46
+#: templates/components/second-pillar-246-hero.php:48
 #: templates/second-pillar-246-content.php:54
 #: templates/second-pillar-rejoin-content.php:54
 msgid "From income tax"
 msgstr ""
 
-#: templates/components/second-pillar-246-hero.php:51
+#: templates/components/second-pillar-246-hero.php:53
 #: templates/second-pillar-246-content.php:55
 #: templates/second-pillar-rejoin-content.php:55
 msgid "From social tax"
 msgstr ""
 
-#: templates/components/second-pillar-246-hero.php:51
+#: templates/components/second-pillar-246-hero.php:53
 msgid "The state adds 4% of your gross salary, funded from social tax."
 msgstr ""
 
-#: templates/components/second-pillar-246-hero.php:56
+#: templates/components/second-pillar-246-hero.php:58
 #: templates/second-pillar-rejoin-content.php:62
 msgid "Into your II pillar each month"
 msgstr ""
 
-#: templates/components/second-pillar-246-hero.php:61
+#: templates/components/second-pillar-246-hero.php:63
 #: templates/second-pillar-246-content.php:80
 msgid "Raise your contribution"
 msgstr ""
 
-#: templates/components/second-pillar-246-hero.php:63
+#: templates/components/second-pillar-246-hero.php:65
 msgid "Log in and make your choice. You can change it every year."
 msgstr ""
 
