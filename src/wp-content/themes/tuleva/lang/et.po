@@ -14,7 +14,7 @@ msgstr ""
 "X-Generator: Poedit 3.8\n"
 "X-Poedit-Basepath: .\n"
 
-#: functions.php:32
+#: functions.php:33
 #: helpers/acf/init.php:22
 #: helpers/post-types/init.php:9
 #: widgets/init.php:15
@@ -1842,7 +1842,7 @@ msgstr "Sissemakse"
 #: templates/child-savings-content.php:37
 #: templates/child-savings-content.php:46
 #: templates/company-savings-content.php:37
-#: templates/components/second-pillar-246-hero.php:51
+#: templates/components/second-pillar-246-hero.php:53
 #: templates/second-pillar-246-content.php:24
 msgid "More information"
 msgstr "Lisainfo"
@@ -2807,19 +2807,19 @@ msgstr ""
 msgid "From your net salary"
 msgstr "Sinu netopalgast"
 
-#: templates/components/second-pillar-246-hero.php:46
+#: templates/components/second-pillar-246-hero.php:48
 #: templates/second-pillar-246-content.php:54
 #: templates/second-pillar-rejoin-content.php:54
 msgid "From income tax"
 msgstr "Tulumaksust"
 
-#: templates/components/second-pillar-246-hero.php:51
+#: templates/components/second-pillar-246-hero.php:53
 #: templates/second-pillar-246-content.php:55
 #: templates/second-pillar-rejoin-content.php:55
 msgid "From social tax"
 msgstr "Sotsiaalmaksust"
 
-#: templates/components/second-pillar-246-hero.php:56
+#: templates/components/second-pillar-246-hero.php:58
 #: templates/second-pillar-rejoin-content.php:62
 msgid "Into your II pillar each month"
 msgstr "II&nbsp;sambasse iga kuu"
@@ -2917,18 +2917,6 @@ msgstr "Enne seda raha teist korda välja võtta ei saa. Ainus erand on puuduv t
 msgid "or"
 msgstr "või"
 
-#: helpers/second-pillar-rejoin.php:23
-msgid "<span class=\"rejoin-cta-line\">If you submitted your withdrawal application by November 2021, you can start saving again from September.</span><br><span class=\"rejoin-cta-line\">To do that, apply by <b>31&nbsp;March</b>.</span>"
-msgstr "<span class=\"rejoin-cta-line\">Kui esitasid raha väljavõtmise avalduse hiljemalt 2021. aasta novembris, saad taas koguma hakata septembrist.</span><br><span class=\"rejoin-cta-line\">Selleks esita avaldus hiljemalt <b>31.&nbsp;märtsiks</b>.</span>"
-
-#: helpers/second-pillar-rejoin.php:24
-msgid "<span class=\"rejoin-cta-line\">If you submitted your withdrawal application by November 2021, you can start saving again from next January.</span><br><span class=\"rejoin-cta-line\">To do that, apply by <b>31&nbsp;July</b>.</span>"
-msgstr "<span class=\"rejoin-cta-line\">Kui esitasid raha väljavõtmise avalduse hiljemalt 2021. aasta novembris, saad taas koguma hakata järgmise aasta jaanuarist.</span><br><span class=\"rejoin-cta-line\">Selleks esita avaldus hiljemalt <b>31.&nbsp;juuliks</b>.</span>"
-
-#: helpers/second-pillar-rejoin.php:25
-msgid "<span class=\"rejoin-cta-line\">If you submitted your withdrawal application by November 2021, you can start saving again from next May.</span><br><span class=\"rejoin-cta-line\">To do that, apply by <b>30&nbsp;November</b>.</span>"
-msgstr "<span class=\"rejoin-cta-line\">Kui esitasid raha väljavõtmise avalduse hiljemalt 2021. aasta novembris, saad taas koguma hakata järgmise aasta maist.</span><br><span class=\"rejoin-cta-line\">Selleks esita avaldus hiljemalt <b>30.&nbsp;novembriks</b>.</span>"
-
 #: templates/second-pillar-rejoin-content.php:149
 msgid "Your contribution goes into the II pillar automatically, straight from your salary. You don't have to do a thing."
 msgstr "Sissemakse läheb II&nbsp;sambasse automaatselt otse palgast. Sina ei pea midagi tegema."
@@ -3018,7 +3006,7 @@ msgstr "Sinu panus brutopalgast"
 msgid "From your taxes"
 msgstr "Sinu maksudest"
 
-#: templates/components/second-pillar-246-hero.php:23
+#: templates/components/second-pillar-246-hero.php:25
 #: templates/second-pillar-246-content.php:16
 #: templates/second-pillar-rejoin-content.php:23
 msgid "Your gross salary"
@@ -3381,42 +3369,42 @@ msgstr "Kuidas tulevane mina sündis?"
 msgid "Future Me was born as one of the winning ideas at the Tuleva members' hackathon in October 2026, with the help of more than 300 Tuleva members. Thank you Kadi, Dain, Meelis, Priit and Mirko for contributing to it."
 msgstr "Tulevane mina sündis rohkem kui 300 Tuleva liikme kaasabil Tuleva liikmete häkatonil oktoobris 2026 ühe võiduideena. Aitäh Kadi, Dain, Meelis, Priit ja Mirko, et lahendusse panustasite."
 
-#: templates/components/second-pillar-246-hero.php:11
+#: templates/components/second-pillar-246-hero.php:12
 msgid "Raise your II&nbsp;pillar contribution"
 msgstr "Tõsta II samba sissemakset"
 
-#: templates/components/second-pillar-246-hero.php:12
+#: templates/components/second-pillar-246-hero.php:13
 msgid "For every 100&nbsp;€ you set aside from your pay, 128&nbsp;€ goes into your II&nbsp;pillar."
 msgstr "Iga 100&nbsp;€ kohta, mille palgast kõrvale paned, jõuab II&nbsp;sambasse 128&nbsp;€."
 
-#: templates/components/second-pillar-246-hero.php:13
+#: templates/components/second-pillar-246-hero.php:15
 msgid "The difference is your income tax benefit. <strong>The deadline is 30&nbsp;November.</strong>"
 msgstr "Vahe on sinu tulumaksuvõit. <strong>Tähtaeg 30.&nbsp;november.</strong>"
 
-#: templates/components/second-pillar-246-hero.php:19
+#: templates/components/second-pillar-246-hero.php:21
 msgid "II pillar tax benefit calculator"
 msgstr "II samba maksuvõidu kalkulaator"
 
-#: templates/components/second-pillar-246-hero.php:27
+#: templates/components/second-pillar-246-hero.php:29
 msgid "Your contribution from gross salary"
 msgstr "Sinu sissemakse brutopalgast"
 
-#: templates/components/second-pillar-246-hero.php:41
+#: templates/components/second-pillar-246-hero.php:43
 #: templates/second-pillar-246-content.php:53
 msgctxt "II pillar 2-4-6 page"
 msgid "From your net salary"
 msgstr "Netopalgast"
 
-#: templates/components/second-pillar-246-hero.php:51
+#: templates/components/second-pillar-246-hero.php:53
 msgid "The state adds 4% of your gross salary, funded from social tax."
 msgstr "Riik lisab sotsiaalmaksu arvelt 4% sinu brutopalgast."
 
-#: templates/components/second-pillar-246-hero.php:61
+#: templates/components/second-pillar-246-hero.php:63
 #: templates/second-pillar-246-content.php:80
 msgid "Raise your contribution"
 msgstr "Tõstan sissemakset"
 
-#: templates/components/second-pillar-246-hero.php:63
+#: templates/components/second-pillar-246-hero.php:65
 msgid "Log in and make your choice. You can change it every year."
 msgstr "Logi sisse ja tee oma valik. Saad seda igal aastal muuta."
 
@@ -3560,55 +3548,43 @@ msgstr "Jah. Maksuvõit ei sõltu east: iga 100&nbsp;€ kohta, mille palgast k�
 msgid "From the age of 60 you can also use your II&nbsp;pillar savings on better terms: income tax is 10%, or 0% with a fund pension paid out regularly."
 msgstr "Alates 60.&nbsp;eluaastast saad II&nbsp;samba vara ka soodsamalt kasutada: tulumaks on 10%, regulaarsete väljamaksetega fondipensioni puhul 0%. <a class=\"inline\" href=\"https://tuleva.ee/soovitused/retsept-60ndates-kogumiseks/\">Loe lähemalt kogumisest 60ndates →</a>"
 
-#: templates/components/second-pillar-246-hero.php:15
-#: templates/components/second-pillar-246-hero.php:65
+#: templates/components/second-pillar-246-hero.php:17
+#: templates/components/second-pillar-246-hero.php:67
 msgid "https://tuleva.ee/en/increase-ii-pillar-payments-2/#kalkulaator"
 msgstr "https://tuleva.ee/ii-samba-sissemakse-suurendamine-2-4-6/#kalkulaator"
 
-#: templates/components/second-pillar-246-hero.php:15
-#: templates/components/second-pillar-246-hero.php:65
+#: templates/components/second-pillar-246-hero.php:17
+#: templates/components/second-pillar-246-hero.php:67
 msgid "Find out more"
 msgstr "Uurin lähemalt"
-
-#: helpers/second-pillar-rejoin.php:11
-msgid "See how much of your taxes you can direct into your own II&nbsp;pillar&nbsp;account. <b class=\"text-highlight text-nowrap\">Deadline 31&nbsp;March.</b>"
-msgstr "Vaata, kui palju oma maksudest saad taas suunata enda II&nbsp;samba kontole. <b class=\"text-highlight text-nowrap\">Tähtaeg 31.&nbsp;märts.</b>"
-
-#: helpers/second-pillar-rejoin.php:12
-msgid "See how much of your taxes you can direct into your own II&nbsp;pillar&nbsp;account. <b class=\"text-highlight text-nowrap\">Deadline 31&nbsp;July.</b>"
-msgstr "Vaata, kui palju oma maksudest saad taas suunata enda II&nbsp;samba kontole. <b class=\"text-highlight text-nowrap\">Tähtaeg 31.&nbsp;juuli.</b>"
-
-#: helpers/second-pillar-rejoin.php:13
-msgid "See how much of your taxes you can direct into your own II&nbsp;pillar&nbsp;account. <b class=\"text-highlight text-nowrap\">Deadline 30&nbsp;November.</b>"
-msgstr "Vaata, kui palju oma maksudest saad taas suunata enda II&nbsp;samba kontole. <b class=\"text-highlight text-nowrap\">Tähtaeg 30.&nbsp;november.</b>"
 
 #: templates/second-pillar-rejoin-content.php:328
 msgid "Each deadline sets when contributions start: apply by the end of November and they start in May, by the end of March and they start in September, by the end of July and they start in January. If a deadline passes, you can still apply, but contributions start later."
 msgstr "Iga tähtaeg määrab, millal sissemaksed algavad: novembri lõpuks esitatud avalduse järel mais, märtsi lõpuks esitatud avalduse järel septembris ja juuli lõpuks esitatud avalduse järel jaanuaris. Kui tähtaeg möödub, saad avalduse ikka esitada, aga sissemaksed algavad siis hiljem."
 
-#: helpers/second-pillar-rejoin.php:34
+#: helpers/second-pillar-rejoin.php:55
 msgid "31&nbsp;March"
 msgstr "31.&nbsp;märts"
 
-#: helpers/second-pillar-rejoin.php:35
+#: helpers/second-pillar-rejoin.php:56
 msgid "31&nbsp;July"
 msgstr "31.&nbsp;juuli"
 
-#: helpers/second-pillar-rejoin.php:36
+#: helpers/second-pillar-rejoin.php:57
 msgid "30&nbsp;November"
 msgstr "30.&nbsp;november"
 
-#: helpers/second-pillar-rejoin.php:46
+#: helpers/second-pillar-rejoin.php:67
 msgctxt "until the rejoin deadline"
 msgid "31&nbsp;March"
 msgstr "31.&nbsp;märtsini"
 
-#: helpers/second-pillar-rejoin.php:47
+#: helpers/second-pillar-rejoin.php:68
 msgctxt "until the rejoin deadline"
 msgid "31&nbsp;July"
 msgstr "31.&nbsp;juulini"
 
-#: helpers/second-pillar-rejoin.php:48
+#: helpers/second-pillar-rejoin.php:69
 msgctxt "until the rejoin deadline"
 msgid "30&nbsp;November"
 msgstr "30.&nbsp;novembrini"
@@ -3644,18 +3620,56 @@ msgstr "<strong>II&nbsp;sammas, %1$s&nbsp;aastas:</strong> %2$s tuleb sotsiaalma
 msgid "The amounts are in today's money. The I&nbsp;pillar is a promise from the state: its size and indexation depend on future laws. Your II&nbsp;pillar assets are yours, but their value depends on the fund's returns and can also fall. Sources: Social Insurance Board, Statistics Estonia."
 msgstr "Summad on tänases rahas. I&nbsp;sammas on riigi lubadus: selle suurus ja indekseerimine sõltuvad tulevastest seadustest. II&nbsp;samba vara on sinu oma, aga selle väärtus sõltub fondi tootlusest ja võib ka langeda. Allikad: Sotsiaalkindlustusamet, Statistikaamet."
 
-#: helpers/second-pillar-rejoin.php
-msgid "See how much of your taxes you can direct into your own II&nbsp;pillar&nbsp;account. <b class=\"text-highlight text-nowrap\">Today is the deadline.</b>"
-msgstr "Vaata, kui palju oma maksudest saad taas suunata enda II&nbsp;samba kontole. <b class=\"text-highlight text-nowrap\">Täna on tähtaeg.</b>"
-
-#: templates/components/second-pillar-246-hero.php
+#: templates/components/second-pillar-246-hero.php:15
 msgid "The difference is your income tax benefit. <strong>Today is the deadline.</strong>"
 msgstr "Vahe on sinu tulumaksuvõit. <strong>Täna on tähtaeg.</strong>"
 
-#: templates/components/second-pillar-246-hero.php
+#: templates/components/second-pillar-246-hero.php:15
 msgid "The difference is your income tax benefit."
 msgstr "Vahe on sinu tulumaksuvõit."
 
-#: helpers/second-pillar-rejoin.php
-msgid "See how much of your taxes you can direct into your own II&nbsp;pillar&nbsp;account."
-msgstr "Vaata, kui palju oma maksudest saad taas suunata enda II&nbsp;samba kontole."
+#. translators: %d: the year by whose March the saver withdrew
+#: helpers/second-pillar-rejoin.php:17
+#, php-format
+msgid "If you withdrew your II&nbsp;pillar money by March %d, you can rejoin now. Contributions start in September."
+msgstr "Kui võtsid II&nbsp;sambast raha välja hiljemalt märtsis %d, saad nüüd uuesti liituda. Sissemaksed algavad septembris."
+
+#. translators: %d: the year by whose July the saver withdrew
+#: helpers/second-pillar-rejoin.php:19
+#, php-format
+msgid "If you withdrew your II&nbsp;pillar money by July %d, you can rejoin now. Contributions start in January."
+msgstr "Kui võtsid II&nbsp;sambast raha välja hiljemalt juulis %d, saad nüüd uuesti liituda. Sissemaksed algavad jaanuaris."
+
+#. translators: %d: the year by whose November the saver withdrew
+#: helpers/second-pillar-rejoin.php:21
+#, php-format
+msgid "If you withdrew your II&nbsp;pillar money by November %d, you can rejoin now. Contributions start in May."
+msgstr "Kui võtsid II&nbsp;sambast raha välja hiljemalt novembris %d, saad nüüd uuesti liituda. Sissemaksed algavad mais."
+
+#: helpers/second-pillar-rejoin.php:25
+msgid "Today is the deadline."
+msgstr "Täna on tähtaeg."
+
+#: helpers/second-pillar-rejoin.php:32
+msgid "Deadline 31&nbsp;March."
+msgstr "Tähtaeg 31.&nbsp;märts."
+
+#: helpers/second-pillar-rejoin.php:33
+msgid "Deadline 31&nbsp;July."
+msgstr "Tähtaeg 31.&nbsp;juuli."
+
+#: helpers/second-pillar-rejoin.php:34
+msgid "Deadline 30&nbsp;November."
+msgstr "Tähtaeg 30.&nbsp;november."
+
+#: helpers/second-pillar-rejoin.php:44
+msgid "Apply by <b>31&nbsp;March</b> and your contributions start in September."
+msgstr "Esita avaldus <b>31.&nbsp;märtsiks</b>, siis algavad sinu sissemaksed septembris."
+
+#: helpers/second-pillar-rejoin.php:45
+msgid "Apply by <b>31&nbsp;July</b> and your contributions start in January."
+msgstr "Esita avaldus <b>31.&nbsp;juuliks</b>, siis algavad sinu sissemaksed jaanuaris."
+
+#: helpers/second-pillar-rejoin.php:46
+msgid "Apply by <b>30&nbsp;November</b> and your contributions start in May."
+msgstr "Esita avaldus <b>30.&nbsp;novembriks</b>, siis algavad sinu sissemaksed mais."
