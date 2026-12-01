@@ -3,11 +3,21 @@
 require_once __DIR__ . '/deadline-calculations.php';
 
 /**
- * Returns the rejoin page's hero lead for the deadline still open at $now: 31 March,
- * 31 July or 30 November. The month contributions start is named in the closing lead.
+ * Returns the rejoin page's hero lead. In the month of a deadline it names that deadline:
+ * 31 March, 31 July or 30 November, or on the deadline day itself that today is the deadline.
+ * Earlier in the filing window it names no deadline. The month contributions start is named in
+ * the closing lead.
  */
 function get_second_pillar_rejoin_lead(DateTimeInterface $now) {
-    return match ((int) get_next_second_pillar_deadline($now)->format('n')) {
+    if (is_second_pillar_deadline_day($now)) {
+        return __('See how much of your taxes you can direct into your own II&nbsp;pillar&nbsp;account. <b class="text-highlight text-nowrap">Today is the deadline.</b>', TEXT_DOMAIN);
+    }
+    $deadline_month = (int) get_next_second_pillar_deadline($now)->format('n');
+    $tallinn_month = (int) DateTimeImmutable::createFromInterface($now)->setTimezone(get_tallinn_timezone())->format('n');
+    if ($deadline_month !== $tallinn_month) {
+        return __('See how much of your taxes you can direct into your own II&nbsp;pillar&nbsp;account.', TEXT_DOMAIN);
+    }
+    return match ($deadline_month) {
         3 => __('See how much of your taxes you can direct into your own II&nbsp;pillar&nbsp;account. <b class="text-highlight text-nowrap">Deadline 31&nbsp;March.</b>', TEXT_DOMAIN),
         7 => __('See how much of your taxes you can direct into your own II&nbsp;pillar&nbsp;account. <b class="text-highlight text-nowrap">Deadline 31&nbsp;July.</b>', TEXT_DOMAIN),
         11 => __('See how much of your taxes you can direct into your own II&nbsp;pillar&nbsp;account. <b class="text-highlight text-nowrap">Deadline 30&nbsp;November.</b>', TEXT_DOMAIN),
