@@ -197,6 +197,19 @@ class ThemeEnqueue
                 ]
             );
         }
+        // The III pillar hero's income field takes the focus on arrival; main.js wires it
+        if (current_page_has_component('third_pillar_hero')) {
+            array_push(
+                $assets,
+                [
+                    'handle' => 'salary-arrival-focus',
+                    'src' => $js_path . 'salary-arrival-focus.js',
+                    'ver' => $SALARY_ARRIVAL_FOCUS_JS_ENQUEUE_VERSION,
+                    'js_in_header' => false,
+                    'enqueue' => true
+                ]
+            );
+        }
         // The front page shows the 2-4-6 hero through an ACF layout, without the growth
         // calculator and without taking the focus into the salary field on arrival
         if (!is_page_template('page_second-pillar-246.php') && current_page_has_component('second_pillar_payment_rate_hero')) {
