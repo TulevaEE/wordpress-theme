@@ -1167,7 +1167,7 @@ msgstr "Kes juhib Tuleva fonde?"
 
 #: templates/components/third-pillar-calculator.php:16
 msgid "Total gross income"
-msgstr "Brutotulu kokku"
+msgstr "Sinu brutotulu"
 
 #: templates/components/third-pillar-calculator.php:17
 msgid "view"
