@@ -11,8 +11,8 @@ require_once get_template_directory() . '/helpers/deadline-calculations.php';
     <div class="hero-text">
       <h1><?php _e('Raise your II&nbsp;pillar contribution', TEXT_DOMAIN); ?></h1>
       <p class="dek"><?php _e('For every 100&nbsp;€ you set aside from your pay, 128&nbsp;€ goes into your II&nbsp;pillar.', TEXT_DOMAIN); ?></p>
-      <?php $today = get_current_time_tallinn(); // The payment rate deadline is 30 November; it is named from September on and dropped after it ?>
-      <p class="dek-note"><?php if ($today->format('m-d') === '11-30') : ?><?php _e('The difference is your income tax benefit. <strong>Today is the deadline.</strong>', TEXT_DOMAIN); ?><?php elseif ((int) $today->format('n') >= 9) : ?><?php _e('The difference is your income tax benefit. <strong>The deadline is 30&nbsp;November.</strong>', TEXT_DOMAIN); ?><?php else : ?><?php _e('The difference is your income tax benefit.', TEXT_DOMAIN); ?><?php endif; ?></p>
+      <?php $today = get_current_time_tallinn(); // The payment rate deadline is 30 November; it is named from September to November ?>
+      <p class="dek-note"><?php if ($today->format('m-d') === '11-30') : ?><?php _e('The difference is your income tax benefit. <strong>Today is the deadline.</strong>', TEXT_DOMAIN); ?><?php elseif (in_array((int) $today->format('n'), [9, 10, 11], true)) : ?><?php _e('The difference is your income tax benefit. <strong>The deadline is 30&nbsp;November.</strong>', TEXT_DOMAIN); ?><?php else : ?><?php _e('The difference is your income tax benefit.', TEXT_DOMAIN); ?><?php endif; ?></p>
       <?php if (!is_page_template('page_second-pillar-246.php')) : // Elsewhere the landing page's detail is one click away ?>
         <p class="hero-more"><a href="<?php echo esc_url(__('https://tuleva.ee/en/increase-ii-pillar-payments-2/#kalkulaator', TEXT_DOMAIN)); ?>"><?php _e('Find out more', TEXT_DOMAIN); ?></a></p>
       <?php endif; ?>
