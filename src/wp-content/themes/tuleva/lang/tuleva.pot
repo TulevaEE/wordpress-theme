@@ -9,7 +9,7 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-12-01T10:21:42+00:00\n"
+"POT-Creation-Date: 2026-12-01T15:58:59+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 
@@ -313,7 +313,7 @@ msgstr ""
 
 #: templates/child-savings-content.php:31
 #: templates/components/front-hero/calculator.php:31
-#: templates/components/third-pillar-calculator.php:109
+#: templates/components/third-pillar-calculator.php:106
 msgid "&euro;/month"
 msgstr ""
 
@@ -326,6 +326,14 @@ msgstr ""
 #: templates/child-savings-content.php:46
 #: templates/company-savings-content.php:37
 #: templates/components/second-pillar-246-hero.php:53
+#: templates/components/third-pillar-calculator.php:31
+#: templates/components/third-pillar-calculator.php:47
+#: templates/components/third-pillar-calculator.php:67
+#: templates/components/third-pillar-calculator.php:78
+#: templates/components/third-pillar-calculator.php:97
+#: templates/components/third-pillar-calculator.php:115
+#: templates/components/third-pillar-calculator.php:137
+#: templates/components/third-pillar-calculator.php:148
 #: templates/second-pillar-246-content.php:24
 msgid "More information"
 msgstr ""
@@ -1085,7 +1093,7 @@ msgid "years"
 msgstr ""
 
 #: templates/components/front-hero/calculator.php:23
-#: templates/components/third-pillar-calculator.php:98
+#: templates/components/third-pillar-calculator.php:95
 msgid "Gross salary"
 msgstr ""
 
@@ -1905,7 +1913,7 @@ msgid "issued a licence to Tuleva fund manager and controls that our everyday op
 msgstr ""
 
 #: templates/components/modal-security.php:43
-msgid "Swedbank"
+msgid "SEB"
 msgstr ""
 
 #: templates/components/modal-security.php:46
@@ -2083,7 +2091,7 @@ msgstr ""
 
 #: templates/components/second-pillar-payment-rate-calculator.php:59
 #: templates/components/third-pillar-calculator.php:65
-#: templates/components/third-pillar-calculator.php:138
+#: templates/components/third-pillar-calculator.php:135
 msgid "Yearly gain from income tax"
 msgstr ""
 
@@ -2114,7 +2122,7 @@ msgstr ""
 #: templates/components/third-pillar-calculator.php:23
 #: templates/components/third-pillar-calculator.php:39
 #: templates/components/third-pillar-calculator.php:55
-#: templates/components/third-pillar-calculator.php:127
+#: templates/components/third-pillar-calculator.php:124
 msgid "&euro;/year"
 msgstr ""
 
@@ -2135,7 +2143,7 @@ msgid "Gifts and donations, education costs, including kindergarten fees. Limite
 msgstr ""
 
 #: templates/components/third-pillar-calculator.php:68
-#: templates/components/third-pillar-calculator.php:141
+#: templates/components/third-pillar-calculator.php:138
 msgid "The declaration of income for this year will start on February 15 next year. Remember that you cannot get more income tax back than you paid this year."
 msgstr ""
 
@@ -2144,37 +2152,29 @@ msgid "Contribute up to"
 msgstr ""
 
 #: templates/components/third-pillar-calculator.php:79
-#: templates/components/third-pillar-calculator.php:152
+#: templates/components/third-pillar-calculator.php:149
 msgid "Contributions to the III pillar are subject to an income tax discount of up to 15% of taxable income in Estonia, but not more than 6000&nbsp;€/year"
 msgstr ""
 
 #: templates/components/third-pillar-calculator.php:88
-#: templates/components/third-pillar-calculator.php:161
+#: templates/components/third-pillar-calculator.php:158
 msgid "Make a III pillar payment"
 msgstr ""
 
-#: templates/components/third-pillar-calculator.php:92
-msgid "Making a payment is <strong>free</strong> and takes only 2 minutes."
-msgstr ""
-
-#: templates/components/third-pillar-calculator.php:101
+#: templates/components/third-pillar-calculator.php:98
 msgid "Your monthly gross salary (before tax). Including parental benefits, unemployment insurance benefits, sickness benefits, pension, etc."
 msgstr ""
 
-#: templates/components/third-pillar-calculator.php:116
+#: templates/components/third-pillar-calculator.php:113
 msgid "Other gross income"
 msgstr ""
 
-#: templates/components/third-pillar-calculator.php:119
+#: templates/components/third-pillar-calculator.php:116
 msgid "Yearly gross income taxed at 22% including rental, Airbnb, interest, income from the sale of securities or other assets; dividends taxed at 7%; and II/III pillar pension payments at 10% or 22%."
 msgstr ""
 
-#: templates/components/third-pillar-calculator.php:149
+#: templates/components/third-pillar-calculator.php:146
 msgid "Contribute monthly up to"
-msgstr ""
-
-#: templates/components/third-pillar-calculator.php:165
-msgid "Setting up a recurring III pillar payment is <strong>free</strong> and takes only 2&nbsp;minutes."
 msgstr ""
 
 #: templates/footer/beacon-toggle-help.php:3

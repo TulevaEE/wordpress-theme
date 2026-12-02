@@ -40,7 +40,7 @@
                             </div>
                             <div class="security-block__content">
                                 <h3 class="m-0 mb-2 h4">
-                                    <?php _e('Swedbank', TEXT_DOMAIN) ?>
+                                    <?php _e('SEB', TEXT_DOMAIN) ?>
                                 </h3>
                                 <p>
                                     <?php _e('is Tuleva pension funds’ depositary bank. Depositary bank approves every transaction with fund’s assets. Exactly like with bank’s own funds.', TEXT_DOMAIN) ?>
