@@ -90,8 +90,11 @@ application password. An authenticated REST request is answered **403**
 valid credential gets WordPress's own 401. In wp-admin the value is not taken; a refused
 deletion leaves the value and its ACF reference row in place.
 
-The capability comes with the *Fund document writer* role, which may read, upload media and
-update pages, private ones too (the shared documents page is private), and holds
+The capability comes with the *Fund document writer* role, which may read, upload media,
+delete media it uploaded itself (agent-gateway deletes a monthly report it uploaded for a
+request that was not approved; `delete_posts` reaches no other account's upload, and the role
+has no page or post of its own to delete) and update pages, private ones too (the shared
+documents page is private), and holds
 `unfiltered_html` like every Editor: without it WordPress runs the stored page body and title
 through kses on every update, even one that sets only fields, and strips any iframe,
 script, form or SVG in them. So an application password of one of these accounts

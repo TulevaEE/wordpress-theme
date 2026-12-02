@@ -419,8 +419,10 @@ function tuleva_disclosure_log(int $post_id, string $name, $before, $after, stri
 
 /**
  * What the REST writers' calls need: read pages and media, upload a PDF (onboarding-service,
- * the reports' Apps Script), update a published page someone else wrote (all of them), read
- * and update the private shared documents page (agent-gateway), and TULEVA_DISCLOSURE_WRITER.
+ * the reports' Apps Script, agent-gateway's monthly reports), delete a file the account uploaded
+ * itself (agent-gateway, a report whose request was not approved: delete_posts reaches no one
+ * else's upload), update a published page someone else wrote (all of them), read and update the
+ * private shared documents page (agent-gateway), and TULEVA_DISCLOSURE_WRITER.
  * And unfiltered_html, as every Editor has: without it WordPress runs the stored page body and
  * title through kses on each update, even one that sets only fields, and strips any iframe,
  * script, form or SVG in them.
@@ -430,6 +432,7 @@ function tuleva_disclosure_writer_capabilities(): array
     return [
         'read' => true,
         'upload_files' => true,
+        'delete_posts' => true,
         'edit_pages' => true,
         'edit_others_pages' => true,
         'edit_published_pages' => true,
