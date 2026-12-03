@@ -17,7 +17,7 @@
 
                             <div class="media-box">
                                 <div class="media-box__media">
-                                    <img class="media-box__image" loading="lazy" decoding="async" src="<?php echo get_template_directory_uri() ?>/img/tonu-pekk.png" alt="Tõnu Pekk">
+                                    <img class="media-box__image" loading="lazy" decoding="async" src="https://tuleva.ee/wp-content/uploads/2025/03/Tonu-Pekk-320x320-optimized-1.jpg" alt="Tõnu Pekk">
                                 </div>
                                 <div class="media-box__body">
                                     <h4 class="media-box__title">Tõnu Pekk</h4>
@@ -27,7 +27,7 @@
 
                             <div class="media-box">
                                 <div class="media-box__media">
-                                    <img class="media-box__image" loading="lazy" decoding="async" src="https://tuleva.ee/wp-content/uploads/2017/04/priit-lepasepp.png" alt="Priit Lepasepp">
+                                    <img class="media-box__image" loading="lazy" decoding="async" src="https://tuleva.ee/wp-content/uploads/2025/03/Priit-Lepasepp-320x320-optimized-1.jpg" alt="Priit Lepasepp">
                                 </div>
                                 <div class="media-box__body">
                                     <h4 class="media-box__title">Priit Lepasepp</h4>
@@ -57,7 +57,7 @@
 
                             <div class="media-box">
                                 <div class="media-box__media">
-                                    <img class="media-box__image" loading="lazy" decoding="async" src="https://tuleva.ee/wp-content/uploads/2014/11/10.jpg" alt="Kristo Käärmann">
+                                    <img class="media-box__image" loading="lazy" decoding="async" src="https://tuleva.ee/wp-content/uploads/2025/03/Kristo-Kaarmann-320x320-optimized.jpg" alt="Kristo Käärmann">
                                 </div>
                                 <div class="media-box__body">
                                     <h4 class="media-box__title">Kristo Käärmann</h4>
@@ -87,7 +87,7 @@
 
                             <div class="media-box">
                                 <div class="media-box__media">
-                                    <img class="media-box__image" loading="lazy" decoding="async" src="https://tuleva.ee/wp-content/uploads/2014/11/15.jpg" alt="Indrek Kasela">
+                                    <img class="media-box__image" loading="lazy" decoding="async" src="https://tuleva.ee/wp-content/uploads/2024/10/indrek-kasela-noukogu.jpg" alt="Indrek Kasela">
                                 </div>
                                 <div class="media-box__body">
                                     <h4 class="media-box__title">Indrek Kasela</h4>
@@ -97,7 +97,7 @@
 
                             <div class="media-box">
                                 <div class="media-box__media">
-                                    <img class="media-box__image" loading="lazy" decoding="async" src="https://tuleva.ee/wp-content/uploads/2017/04/annika-uudelepp.png" alt="Annika Uudelepp">
+                                    <img class="media-box__image" loading="lazy" decoding="async" src="https://tuleva.ee/wp-content/uploads/2025/03/Annika-Uudelepp-320x320-optimized-1.jpg" alt="Annika Uudelepp">
                                 </div>
                                 <div class="media-box__body">
                                     <h4 class="media-box__title">Annika Uudelepp</h4>
@@ -137,7 +137,7 @@
 
                             <div class="media-box">
                                 <div class="media-box__media">
-                                    <img class="media-box__image" loading="lazy" decoding="async" src="https://tuleva.ee/wp-content/uploads/2014/11/9.jpg" alt="Loit Linnupõld">
+                                    <img class="media-box__image" loading="lazy" decoding="async" src="https://tuleva.ee/wp-content/uploads/2025/03/Loit-Linnupold-320x320-optimized-1.jpg" alt="Loit Linnupõld">
                                 </div>
                                 <div class="media-box__body">
                                     <h4 class="media-box__title">Loit Linnupõld</h4>
