@@ -1,9 +1,44 @@
 <?php
 /**
- * Search engine and page speed fixes that are not page content: the font host's
- * connection hint, and serving small images where a template holds only an
- * upload's full-size URL.
+ * Search engine and page speed fixes that are not page content: one host for
+ * every page, the font host's connection hint, and serving small images where a
+ * template holds only an upload's full-size URL.
  */
+
+/**
+ * The same address on the site's own host, for a request that reached the
+ * hosting server under another name, such as the server's own name or its IP
+ * address. Search engines that follow such a name find every page a second time.
+ *
+ * @param  string $home           The site's home URL
+ * @param  string $requested_host The request's Host header, port included
+ * @param  string $request_uri    The requested path and query
+ * @return string|null            Null when the request is on the site's own host
+ */
+function tuleva_canonical_host_url(string $home, string $requested_host, string $request_uri): ?string
+{
+    $canonical_host = parse_url($home, PHP_URL_HOST);
+    if (strtolower((string) parse_url('//' . $requested_host, PHP_URL_HOST)) === $canonical_host) {
+        return null;
+    }
+    return rtrim($home, '/') . $request_uri;
+}
+
+/**
+ * Sends a page request that reached production under another host name to the
+ * same page on the site's own host. A local copy answers on whatever address
+ * it is opened with.
+ */
+function tuleva_redirect_to_canonical_host(): void
+{
+    if (wp_get_environment_type() !== 'production') {
+        return;
+    }
+    $url = tuleva_canonical_host_url(get_option('home'), $_SERVER['HTTP_HOST'] ?? '', $_SERVER['REQUEST_URI'] ?? '/');
+    if ($url !== null && wp_redirect($url, 301, 'Tuleva canonical host')) {
+        exit;
+    }
+}
 
 /**
  * Adds a preconnect to the Google Fonts file host, which the stylesheet from
@@ -89,5 +124,6 @@ function tuleva_plain_image(string $url, array $attributes): string
 }
 
 if (function_exists('add_filter')) {
+    add_action('template_redirect', 'tuleva_redirect_to_canonical_host', 1);
     add_filter('wp_resource_hints', 'tuleva_font_resource_hints', 10, 2);
 }

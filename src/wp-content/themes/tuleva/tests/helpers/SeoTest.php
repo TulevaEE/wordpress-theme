@@ -114,6 +114,31 @@ final class SeoTest extends TestCase
     }
 
     #[Test]
+    public function sendsARequestOnTheHostingServersNameToTheSitesOwnHost(): void
+    {
+        $this->assertSame(
+            'https://tuleva.ee/?page_id=21201',
+            tuleva_canonical_host_url('https://tuleva.ee', 'server-1.hosting.example', '/?page_id=21201')
+        );
+        $this->assertSame(
+            'https://tuleva.ee/iii-sammas/',
+            tuleva_canonical_host_url('https://tuleva.ee', '192.0.2.48:443', '/iii-sammas/')
+        );
+        $this->assertSame(
+            'https://tuleva.ee/',
+            tuleva_canonical_host_url('https://tuleva.ee', '', '/')
+        );
+    }
+
+    #[Test]
+    public function leavesARequestOnTheSitesOwnHostAlone(): void
+    {
+        $this->assertNull(tuleva_canonical_host_url('https://tuleva.ee', 'tuleva.ee', '/iii-sammas/'));
+        $this->assertNull(tuleva_canonical_host_url('https://tuleva.ee', 'Tuleva.EE:443', '/en/'));
+        $this->assertNull(tuleva_canonical_host_url('http://localhost:8880', 'localhost:8880', '/'));
+    }
+
+    #[Test]
     public function rendersAnyOtherImageAsBefore(): void
     {
         $url = 'https://tuleva.ee/wp-content/uploads/2018/04/founding-members@2x.jpg';
