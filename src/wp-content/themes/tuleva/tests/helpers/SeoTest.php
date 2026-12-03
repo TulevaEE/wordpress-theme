@@ -136,6 +136,30 @@ final class SeoTest extends TestCase
         $this->assertNull(tuleva_canonical_host_url('https://tuleva.ee', 'tuleva.ee', '/iii-sammas/'));
         $this->assertNull(tuleva_canonical_host_url('https://tuleva.ee', 'Tuleva.EE:443', '/en/'));
         $this->assertNull(tuleva_canonical_host_url('http://localhost:8880', 'localhost:8880', '/'));
+        $this->assertNull(tuleva_canonical_host_url('https://Tuleva.ee', 'tuleva.ee', '/iii-sammas/'));
+    }
+
+    #[Test]
+    public function buildsTheTargetFromTheHomeHostAndTheRequestedPathAlone(): void
+    {
+        $this->assertSame(
+            'https://tuleva.ee/iii-sammas/',
+            tuleva_canonical_host_url('https://Tuleva.ee', 'server-1.hosting.example', '/iii-sammas/')
+        );
+        $this->assertSame(
+            'https://tuleva.ee/en/iii-sammas/',
+            tuleva_canonical_host_url('https://tuleva.ee/en', 'server-1.hosting.example', '/en/iii-sammas/')
+        );
+        $this->assertSame(
+            'https://tuleva.ee/',
+            tuleva_canonical_host_url('https://tuleva.ee', 'server-1.hosting.example', 'http://elsewhere.example/x')
+        );
+    }
+
+    #[Test]
+    public function redirectsNowhereWhenTheHomeUrlHasNoHost(): void
+    {
+        $this->assertNull(tuleva_canonical_host_url('', 'server-1.hosting.example', '/a'));
     }
 
     #[Test]

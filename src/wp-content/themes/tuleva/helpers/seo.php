@@ -17,17 +17,22 @@
  */
 function tuleva_canonical_host_url(string $home, string $requested_host, string $request_uri): ?string
 {
-    $canonical_host = parse_url($home, PHP_URL_HOST);
-    if (strtolower((string) parse_url('//' . $requested_host, PHP_URL_HOST)) === $canonical_host) {
+    $canonical_host = strtolower((string) parse_url($home, PHP_URL_HOST));
+    $host = strtolower((string) parse_url('//' . $requested_host, PHP_URL_HOST));
+    if ($canonical_host === '' || $host === $canonical_host) {
         return null;
     }
-    return rtrim($home, '/') . $request_uri;
+    $path = str_starts_with($request_uri, '/') ? $request_uri : '/';
+    return parse_url($home, PHP_URL_SCHEME) . '://' . $canonical_host . $path;
 }
 
 /**
  * Sends a page request that reached production under another host name to the
- * same page on the site's own host. A local copy answers on whatever address
- * it is opened with.
+ * same page on the site's own host. It runs ahead of Really Simple Security's
+ * redirect to https (wp, priority 40), so a plain-http request goes straight to
+ * tuleva.ee instead of to https on the server's name, which its certificate
+ * does not cover. The Docker copy, whose environment type is local, answers on
+ * whatever address it is opened with.
  */
 function tuleva_redirect_to_canonical_host(): void
 {
@@ -124,6 +129,6 @@ function tuleva_plain_image(string $url, array $attributes): string
 }
 
 if (function_exists('add_filter')) {
-    add_action('template_redirect', 'tuleva_redirect_to_canonical_host', 1);
+    add_action('wp', 'tuleva_redirect_to_canonical_host', 1);
     add_filter('wp_resource_hints', 'tuleva_font_resource_hints', 10, 2);
 }
