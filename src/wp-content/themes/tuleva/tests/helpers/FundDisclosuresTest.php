@@ -2034,6 +2034,26 @@ final class FundDisclosuresTest extends TestCase
         $this->assertStringNotContainsString('<li', $documents[1]);
     }
 
+    /**
+     * TKF100's KID says the month-by-month performance scenarios are on this page (PRIIPs Q&A 19),
+     * so its documents list links the CSV onboarding-service builds from the published months.
+     */
+    #[Test]
+    public function the_savings_fund_page_links_its_performance_scenario_history_by_its_isin(): void
+    {
+        FakeFundPage::$fields['fund_isin'] = 'EE0000003283';
+        FakeWordPress::respondWith(503, '');
+
+        $html = $this->renderSavingsPage();
+
+        $this->assertSame(1, preg_match('/>Documents<\/h2>\s*<ul[^>]*>(.*?)<\/ul>/s', $html, $documents));
+        $this->assertStringContainsString(
+            '<a href="https://onboarding-service.tuleva.ee/v1/funds/EE0000003283/kid-scenarios?format=csv">'
+            . 'Download performance scenario history</a>',
+            $documents[1]
+        );
+    }
+
     #[Test]
     #[PHPUnit\Framework\Attributes\DataProvider('fundTemplates')]
     public function a_fund_page_links_the_shared_page_s_documents_once_they_are_set(string $template): void

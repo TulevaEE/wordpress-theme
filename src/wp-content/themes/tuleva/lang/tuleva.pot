@@ -1351,6 +1351,10 @@ msgstr ""
 msgid "Key Investor Information"
 msgstr ""
 
+#: templates/components/fund-savings-details.php:159
+msgid "Download performance scenario history"
+msgstr ""
+
 #: templates/components/fund-bonds-details.php:130
 #: templates/components/fund-bonds-details.php:133
 #: templates/components/fund-savings-details.php:159
