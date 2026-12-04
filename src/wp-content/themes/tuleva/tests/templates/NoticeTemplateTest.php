@@ -9,16 +9,7 @@ if (!defined('TEXT_DOMAIN')) {
 }
 
 require_once __DIR__ . '/../support/FakeTranslations.php';
-
-function get_sub_field(string $name): string
-{
-    return NoticeTemplateTest::$subFields[$name];
-}
-
-function the_sub_field(string $name): void
-{
-    echo get_sub_field($name);
-}
+require_once __DIR__ . '/../support/FakeSubFields.php';
 
 final class NoticeTemplateTest extends TestCase
 {
@@ -29,11 +20,9 @@ final class NoticeTemplateTest extends TestCase
         'link_text' => 'Read more',
     ];
 
-    public static array $subFields = self::SUB_FIELDS;
-
     protected function setUp(): void
     {
-        self::$subFields = self::SUB_FIELDS;
+        FakeSubFields::$fields = self::SUB_FIELDS;
     }
 
     #[Test]
@@ -54,7 +43,7 @@ final class NoticeTemplateTest extends TestCase
     #[Test]
     public function namesTheNextFilingDeadlineBeforeTheLinkSoTheSentenceEndsOnIt(): void
     {
-        self::$subFields = [
+        FakeSubFields::$fields = [
             ...self::SUB_FIELDS,
             'text' => 'Took money out of your II pillar? By {deadline} you can',
             'link_text' => 'rejoin the II pillar',
