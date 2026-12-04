@@ -44,7 +44,8 @@ if (!function_exists('current_user_can')) {
 
 /**
  * WordPress's do_shortcode() for the theme's own shortcodes: [tag name="value" …] runs the
- * function the theme registers for it, which is named tag_shortcode.
+ * function the theme registers for it, which is named tag_shortcode. Brackets around anything
+ * else stay as typed, as they do in WordPress.
  */
 if (!function_exists('do_shortcode')) {
     function do_shortcode($content)
@@ -52,9 +53,13 @@ if (!function_exists('do_shortcode')) {
         return preg_replace_callback(
             '/\[(\w+)((?:\s+\w+="[^"]*")*)\s*\]/',
             function (array $shortcode): string {
+                $callback = $shortcode[1] . '_shortcode';
+                if (!function_exists($callback)) {
+                    return $shortcode[0];
+                }
                 preg_match_all('/(\w+)="([^"]*)"/', $shortcode[2], $pairs, PREG_SET_ORDER);
 
-                return ($shortcode[1] . '_shortcode')(array_column($pairs, 2, 1));
+                return $callback(array_column($pairs, 2, 1));
             },
             (string) $content
         );
@@ -75,11 +80,22 @@ require_once __DIR__ . '/../../helpers/fund-figure-shortcodes.php';
  */
 final class FundChoosingCardTest extends TestCase
 {
+    /** Every sub field the card reads, empty. */
+    private const CARD = [
+        'pill' => null,
+        'title' => 'Tuleva Maailma Aktsiate Pensionifond',
+        'content' => null,
+        'tile_first' => null,
+        'tile_second' => null,
+        'button_secondary' => null,
+        'button_primary' => null,
+    ];
+
     protected function setUp(): void
     {
         FakeOptions::reset();
         FakeWordPress::reset();
-        FakeSubFields::$fields = [];
+        FakeSubFields::$fields = self::CARD;
         unset(FakeFilters::$filters['wpml_current_language']);
     }
 
@@ -88,6 +104,7 @@ final class FundChoosingCardTest extends TestCase
     {
         $this->listFunds(['TUK75' => 0.003]);
         FakeSubFields::$fields = [
+            ...self::CARD,
             'tile_first' => ['label' => 'Investeerib', 'value' => 'aktsiatesse'],
             'tile_second' => ['label' => 'Tasud', 'value' => '[tuleva_ongoing_charges fund="TUK75" fallback="0,28%"] aastas'],
         ];
@@ -103,10 +120,15 @@ final class FundChoosingCardTest extends TestCase
     {
         $this->listFunds(['TUK00' => 0.0028]);
         FakeSubFields::$fields = [
+            ...self::CARD,
             'tile_first' => ['label' => 'Tasud', 'value' => '[tuleva_ongoing_charges fund="TUK00" fallback="0,3%"] aastas'],
+            'tile_second' => ['label' => 'Viide', 'value' => 'vt [1]'],
         ];
 
-        $this->assertStringContainsString('<span class="mt-1 d-block lead fw-medium">0,28% aastas</span>', $this->renderCard());
+        $html = $this->renderCard();
+
+        $this->assertStringContainsString('<span class="mt-1 d-block lead fw-medium">0,28% aastas</span>', $html);
+        $this->assertStringContainsString('<span class="mt-1 d-block lead fw-medium">vt [1]</span>', $html);
     }
 
     private function renderCard(): string
