@@ -14,7 +14,7 @@
             <div class="py-4 px-sm-4 py-sm-0" style="flex: 1 0 0;">
                 <p class="m-0">
                     <span class="d-block text-secondary"><?php echo $tile_first['label']; ?></span>
-                    <span class="mt-1 d-block lead fw-medium"><?php echo $tile_first['value']; ?></span>
+                    <span class="mt-1 d-block lead fw-medium"><?php echo do_shortcode($tile_first['value'] ?? ''); ?></span>
                 </p>
             </div>
         <?php endif; ?>
@@ -23,7 +23,7 @@
             <div class="py-4 px-sm-4 py-sm-0" style="flex: 1 0 0;">
                 <p class="m-0">
                     <span class="d-block text-secondary"><?php echo $tile_second['label']; ?></span>
-                    <span class="mt-1 d-block lead fw-medium"><?php echo $tile_second['value']; ?></span>
+                    <span class="mt-1 d-block lead fw-medium"><?php echo do_shortcode($tile_second['value'] ?? ''); ?></span>
                 </p>
             </div>
         <?php endif; ?>
