@@ -154,6 +154,11 @@ $remuneration_policy_url = get_remuneration_document_url();
                                     <?php _e(' (in Estonian)', TEXT_DOMAIN) ?>
                                 </li>
                             <?php endif; ?>
+                            <?php if ($fund_isin): ?>
+                                <li>
+                                    <a href="https://onboarding-service.tuleva.ee/v1/funds/<?php echo esc_attr($fund_isin); ?>/kid-scenarios?format=csv"><?php _e('Download performance scenario history', TEXT_DOMAIN) ?></a>
+                                </li>
+                            <?php endif; ?>
                             <?php if ($nav_procedure_url): ?>
                                 <li>
                                     <a href="<?php echo esc_url($nav_procedure_url); ?>"><?php _e('Procedure for determining net worth of fund', TEXT_DOMAIN) ?></a>
