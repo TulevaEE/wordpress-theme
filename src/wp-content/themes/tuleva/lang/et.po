@@ -722,23 +722,23 @@ msgstr "21a"
 
 #: templates/components/modal-founders.php:24
 msgid "Tõnu Pekk is an investor with 30 years of experience, a good deal of it from the international financial sector. Having led development projects and managed investments, he is currently fund manager at Tuleva."
-msgstr "Tõnu Pekk on pikaajalise kogemusega investor. Ta on töötanud finantssektoris, sealhulgas rahvusvaheliselt, vedanud arendusprojekte ja juhtinud investeeringuid. Täna on ta Tuleva fondijuht ning kuulub nii ühistu kui fondivalitseja juhatusse."
+msgstr "Tõnu Pekk on pikaajalise kogemusega investor. Ta on töötanud finantssektoris, sealhulgas rahvusvaheliselt, vedanud arendusprojekte ja juhtinud investeeringuid. Praegu on ta Tuleva fondijuht ning kuulub nii ühistu kui ka fondivalitseja juhatusse."
 
 #: templates/components/modal-founders.php:34
 msgid "Priit Lepasepp's everyday work is aimed at increasing renewable energy generation, and he also serves as one of Tuleva’s legal advisers."
-msgstr "Priit Lepasepp on jurist ja ettevõtja, kes on aidanud üles ehitada Eesti taastuvenergiasektorit. Täna on ta päikese- ja tuuleparke arendava Sunly kaasasutaja ja juht ning kuulub nii Tuleva ühistu kui fondivalitseja nõukogusse."
+msgstr "Priit Lepasepp on jurist ja ettevõtja, kes on aidanud üles ehitada Eesti taastuvenergiasektorit. Ta on päikese- ja tuuleparke arendava Sunly kaasasutaja ja juht ning kuulub nii Tuleva ühistu kui ka fondivalitseja nõukogusse."
 
 #: templates/components/modal-founders.php:44
 msgid "Indrek Neivelt is the founder of Pocopay. He has been in a leading role at Hansabank and other large financial institutions in previous decades, and is now putting his knowledge to work for developing better, simpler payment solutions."
-msgstr "Indrek Neivelt on olnud juhtivrollis Hansapangas ja asutanud mitu finantstehnoloogia ettevõtet. Täna on ta ettevõtja ja investor ning Merko nõukogu liige."
+msgstr "Indrek Neivelt on olnud juhtivrollis Hansapangas ja asutanud mitu finantstehnoloogia ettevõtet. Praegu tegutseb ta ettevõtja ja investorina ning on Merko nõukogu liige."
 
 #: templates/components/modal-founders.php:54
 msgid "Daniel Vaarik has dedicated his career to ensuring that people get clearer and better information they need for making important decisions. He is currently a partner at Akkadian communication agency."
-msgstr "Daniel Vaarik on pühendanud oma karjääri sellele, et inimesteni jõuaksid paremad ja selgemad sõnumid, mille põhjal olulisi otsuseid teha. Täna juhib ta enda asutatud meediaväljaannet Levila."
+msgstr "Daniel Vaarik on pühendanud oma karjääri sellele, et inimesteni jõuaksid paremad ja selgemad sõnumid, mille põhjal olulisi otsuseid teha. Ta juhib enda asutatud meediaväljaannet Levila."
 
 #: templates/components/modal-founders.php:64
 msgid "Kristo Käärmann is a co-founder of Wise. Having witnessed inefficiency in the financial sector, Kristo is helping to lead a revolution in the way money is moved, making currency exchange easier, clearer and more transparent all around the world."
-msgstr "Kristo Käärmann on Wise’i kaasasutaja, kes asus muutma rahaülekandeid ja valuutavahetust lihtsamaks ja läbipaistvamaks. Täna on ta Wise’i tegevjuht ja Tuleva ühistu nõukogu liige."
+msgstr "Kristo Käärmann on Wise’i kaasasutaja, kes asus muutma rahaülekandeid ja valuutavahetust lihtsamaks ja läbipaistvamaks. Ta on Wise’i tegevjuht ja Tuleva ühistu nõukogu liige."
 
 #: templates/components/modal-founders.php:74
 msgid "Mall Hellam is the director of Open Estonia Fund. Mall’s activities are aimed toward making Estonia more open and tolerant, fostering serious discussion on key questions and building a robust civil society."
@@ -746,27 +746,27 @@ msgstr "Mall Hellam seisab selle eest, et Eesti oleks avatud ja salliv ning ühi
 
 #: templates/components/modal-founders.php:84
 msgid "Kirsti Pent is a partner with FORT law offices. Kirsti specializes in financial regulations, helping clients develop clear, specific solutions for financial transactions. She is also one of Tuleva’s legal advisers."
-msgstr "Kirsti Pent on finantsõiguse spetsialist, kes nõustab finantsasutusi tehingutes ja regulatsiooniküsimustes. Täna on ta advokaadibüroo TEGOS partner ja panganduse valdkonna juht ning üks Tuleva juriidilistest nõustajatest."
+msgstr "Kirsti Pent on finantsõiguse spetsialist, kes nõustab finantsasutusi tehingutes ja regulatsiooniküsimustes. Praegu on ta advokaadibüroo TEGOS partner ja panganduse valdkonna juht ning üks Tuleva juriidilistest nõustajatest."
 
 #: templates/components/modal-founders.php:94
 msgid "Indrek Kasela is an entrepreneur and investor. Indrek has longstanding experience in large corporations and has also been busy developing the cultural sphere."
-msgstr "Indrek Kasela on ettevõtja ja investor ning tegev Eesti kultuurielus. Ta kuulub ka Tuleva ühistu nõukogusse."
+msgstr "Indrek Kasela on ettevõtja ja investor ning tegev Eesti kultuurielus. Ta kuulub Tuleva ühistu nõukogusse."
 
 #: templates/components/modal-founders.php:104
 msgid "Annika Uudelepp is a civil society and governance expert with the Praxis think tank, and has long been spotlighting and helping to address issues of concern in Estonian society."
-msgstr "Annika Uudelepp on Tuleva liige number 1 ja üks neljast esimesest juhatuse liikmest, kes Tuleva 2016. aastal käivitasid. Varem juhtis ta mõttekoda Praxis. Täna on ta Tuleva ühistu juhatuse esinaine ja kuulub mitme Eesti organisatsiooni nõukogusse."
+msgstr "Annika Uudelepp on Tuleva liige number 1 ja üks neljast esimesest juhatuse liikmest, kes Tuleva 2016. aastal käivitasid. Varem juhtis ta mõttekoda Praxis. Praegu on ta Tuleva ühistu juhatuse esinaine ja kuulub mitme Eesti organisatsiooni nõukogusse."
 
 #: templates/components/modal-founders.php:114
 msgid "Henrik Karmo is an investor with a broad set of experiences in building various investment companies and developing investment strategies."
-msgstr "Henrik Karmo on investor, kes on üles ehitanud mitu investeerimisettevõtet. Täna juhib ta kaasasutatud INDEXO pensionifondide valitsejat Lätis."
+msgstr "Henrik Karmo on investor, kes on üles ehitanud mitu investeerimisettevõtet. Ta juhib enda kaasasutatud INDEXO pensionifondide valitsejat Lätis."
 
 #: templates/components/modal-founders.php:124
 msgid "Taavi Lepmets is an investor. Since the 1990s, Taavi has been investing into early-phase technologies, and is still on the lookout for new avenues today. "
-msgstr "Taavi Lepmets on investeerinud varajase faasi tehnoloogiaettevõtetesse alates eelmisest sajandist. Täna on ta riskikapitalifondi Trind Ventures kaasasutaja ja partner."
+msgstr "Taavi Lepmets on investeerinud varajase faasi tehnoloogiaettevõtetesse alates 1990. aastatest. Ta on riskikapitalifondi Trind Ventures kaasasutaja ja partner."
 
 #: templates/components/modal-founders.php:134
 msgid "Taavet Hinrikus is a co-founder of Wise. Taavet believes in simple, clear and transparent solutions and is helping to make money transfers and currency exchange easier and more convenient for everyone."
-msgstr "Taavet Hinrikus on Wise’i kaasasutaja ja usub lihtsatesse, selgetesse ja läbipaistvatesse lahendustesse. Täna juhib ta koos partneritega varajase faasi investeerimisfondi Plural."
+msgstr "Taavet Hinrikus on Wise’i kaasasutaja ja oli selle esimene tegevjuht. Praegu juhib ta koos partneritega varajase faasi investeerimisfondi Plural."
 
 #: templates/components/modal-founders.php:144
 msgid "Loit Linnupõld is the founder of Crowdestate. Boasting longstanding experiences in the financial sector, he is helping to bring investors and real estate developers together to develop Estonian investor culture and develop access to capital."
@@ -774,35 +774,35 @@ msgstr "Loit Linnupõld on ettevõtja, kes on pikalt tegutsenud finantssektoris.
 
 #: templates/components/modal-founders.php:154
 msgid "Veljo Otsason is a co-founder of Fortumo and Mobi and an angel investor in more than 15 companies. Veljo’s passion is new technologies: his companies help create better wireless services and payment and authentication systems. "
-msgstr "Veljo Otsason on Fortumo ja Mobi kaasasutaja ning varajase faasi ettevõtete ingelinvestor. Täna on ta investeerimisfondi Superangel kaasasutaja ja partner."
+msgstr "Veljo Otsason on Fortumo ja Mobi kaasasutaja ning varajase faasi ettevõtete ingelinvestor. Praegu on ta investeerimisfondi Superangel kaasasutaja ja partner."
 
 #: templates/components/modal-founders.php:164
 msgid "Rain Rannu is a technology entrepreneur and investor, and a founder of Fortumo and Mobi. Rain’s passion is enterprise and developing new ideas, and likes projects that would not exist without him."
-msgstr "Rain Rannu on tehnoloogiaettevõtja ning Fortumo ja Mobi kaasasutaja. Talle meeldivad projektid, mida ilma temata ei oleks. Täna on ta investeerimisfondi Superangel partner ning filmirežissöör ja -produtsent."
+msgstr "Rain Rannu on tehnoloogiaettevõtja ning Fortumo ja Mobi kaasasutaja. Talle meeldivad projektid, mida ilma temata ei oleks. Ta on investeerimisfondi Superangel partner ning filmirežissöör ja -produtsent."
 
 #: templates/components/modal-founders.php:174
 msgid "Sandor Liive’s passion lies in the energy sector. Sandor served as CEO of the state energy company Eesti Energia for many years and now is engaged in developing new solutions in the energy sector."
-msgstr "Sandor Liive juhtis aastaid Eesti Energiat. Täna on ta energiaettevõtete Fermi Energia ja Gridio kaasasutaja ja nõukogu esimees."
+msgstr "Sandor Liive juhtis aastaid Eesti Energiat. Praegu on ta energiaettevõtete Fermi Energia ja Gridio kaasasutaja ja nõukogu esimees."
 
 #: templates/components/modal-founders.php:184
 msgid "Heikko Mäe is an auditor with a passion for getting things done in a meticulous manner. Heikko shared his knowledge and experience in creating Tuleva funds"
-msgstr "Heikko Mäe on audiitori taustaga finantsjuht, kes jagas oma teadmisi ja kogemusi Tuleva fondide loomisel. Täna on ta Coop Panga juhatuse liige ja riskijuht."
+msgstr "Heikko Mäe on audiitori taustaga finantsjuht, kes jagas oma teadmisi ja kogemusi Tuleva fondide loomisel. Praegu on ta Coop Panga juhatuse liige ja riskijuht."
 
 #: templates/components/modal-founders.php:194
 msgid "Gerd Laub is a legal adviser at Funderbeam. With a background in law, he specializes in providing consultation to financial companies and helps to solve complicated problems in the financial technology sector."
-msgstr "Gerd Laub on finantsõiguse spetsialist. Ta aitas Tuleva fondivalitseja käivitamisel ja kuulus ühistu nõukogusse aastatel 2016–2019. Täna on ta Finantsinspektsiooni juhatuse liige."
+msgstr "Gerd Laub on finantsõiguse spetsialist. Ta aitas Tuleva fondivalitseja käivitamisel ja kuulus ühistu nõukogusse aastatel 2016–2019. Praegu on ta Finantsinspektsiooni juhatuse liige."
 
 #: templates/components/modal-founders.php:204
 msgid "Triinu Tombak provides financial and business advisory services. She currently serves on the supervisory boards of the power utility AS Harju Elekter and the think tank Praxis."
-msgstr "Triinu Tombak tegeleb finants- ja ärinõustamisega. Täna on ta AS-i Harju Elekter nõukogu esinaine ja kuulub veel mitme organisatsiooni nõukogusse."
+msgstr "Triinu Tombak tegeleb finants- ja ärinõustamisega. Ta on AS-i Harju Elekter nõukogu esinaine ja kuulub ka mitme muu organisatsiooni nõukogusse."
 
 #: templates/components/modal-founders.php:214
 msgid "Kadi Lambot is a doctor who has served as CEO of a number of large enterprises. Kadi believes that the medical system needs comprehensive, user-friendly solutions and works to that end as member of the supervisory board of the Cancer Society, Healthy Estonia Foundation, and Tartu University Foundation."
-msgstr "Kadi Lambot on arst, kes on juhtinud mitut tervishoiuettevõtet. Täna on ta Raplamaa haigla ravijuht ja AS-i Hoolekandeteenused nõukogu esinaine."
+msgstr "Kadi Lambot on arst, kes on juhtinud mitut tervishoiuettevõtet. Praegu on ta Raplamaa Haigla ravijuht ja AS-i Hoolekandeteenused nõukogu esinaine."
 
 #: templates/components/modal-founders.php:224
 msgid "Allan Kaldoja is an entrepreneur. His passion is developing CSOs. As supervisory board chairman, he was instrumental in getting SA Vaba Lava (Open Stage Foundation) off the ground."
-msgstr "Allan Kaldoja on jurist ja ettevõtja, kes on aidanud käivitada ja arendada kodanikuühendusi. Täna on ta SA Vaba Lava nõukogu esimees."
+msgstr "Allan Kaldoja on jurist ja ettevõtja, kes on aidanud käivitada ja arendada kodanikuühendusi. Ta on SA Vaba Lava nõukogu esimees."
 
 #: templates/components/modal-founders.php:234
 msgid "Jaak Roosaare is an investor and the author of Rikkaks Saamise Õpik, which translates as a primer on how to get rich. Jaak devotes his time to making Estonians financially savvier, so they could make better financial decisions and enjoy a better life."
