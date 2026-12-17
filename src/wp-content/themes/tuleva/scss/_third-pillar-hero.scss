@@ -23,6 +23,43 @@
 
     h1 {
         text-wrap: balance;
+        margin-bottom: 3rem;
+    }
+
+    // Year-end countdown under the heading, the deadline line close below it. On a phone the
+    // deadline comes first and the timer sits right above the calculator. The timer
+    // partial's own mb-5 is overridden here only, other pages keep it.
+    .third-pillar-hero__text .counter-small {
+        margin-bottom: 1.5rem !important;
+    }
+
+    @include media-breakpoint-down(lg) {
+        .third-pillar-hero__text {
+            display: flex;
+            flex-direction: column;
+        }
+
+        h1 {
+            margin-bottom: 1rem;
+        }
+
+        .third-pillar-hero__text > * {
+            order: 2;
+        }
+
+        .third-pillar-hero__text > h1 {
+            order: 0;
+        }
+
+        .third-pillar-hero__text > .lead {
+            order: 1;
+            margin-bottom: 1.5rem !important;
+        }
+
+        .third-pillar-hero__text .counter-small {
+            order: 2;
+            margin-bottom: 0 !important;
+        }
     }
 
     .lead {
