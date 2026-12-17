@@ -275,12 +275,14 @@ final class FundDisclosureLogTest extends TestCase
     }
 
     #[Test]
-    public function a_figure_is_logged_without_urls(): void
+    public function a_link_is_logged_without_urls_of_its_own(): void
     {
-        $entry = tuleva_disclosure_log_entry('fund_co2_intensity', '83.68', '84.10', 'x', 'rest', 'now', fn(int $id) => 'unused');
+        $before = 'https://www.pensionikeskus.ee/old';
+        $after = 'https://www.pensionikeskus.ee/new';
+        $entry = tuleva_disclosure_log_entry('previous_reports_url', $before, $after, 'x', 'rest', 'now', fn(int $id) => 'unused');
 
         $this->assertArrayNotHasKey('after_url', $entry);
-        $this->assertSame(['83.68', '84.10'], [$entry['before'], $entry['after']]);
+        $this->assertSame([$before, $after], [$entry['before'], $entry['after']]);
     }
 
     /**
@@ -768,13 +770,13 @@ final class FundDisclosureLogTest extends TestCase
     public function a_rest_write_to_a_field_the_writer_may_not_set_is_answered_403(): void
     {
         FakeDisclosureWrite::$login = 'an-editor';
-        $request = new FakeRestRequest('POST', ['acf' => ['hero_title' => 'x', 'prospectus_file' => 102, 'fund_co2_intensity' => '84.10']]);
+        $request = new FakeRestRequest('POST', ['acf' => ['hero_title' => 'x', 'prospectus_file' => 102, 'previous_reports_url' => 'https://www.pensionikeskus.ee/new']]);
 
         $refused = tuleva_disclosure_rest_guard(null, [], $request);
 
         $this->assertInstanceOf(WP_Error::class, $refused);
         $this->assertSame(['tuleva_fund_document_locked', ['status' => 403]], [$refused->get_error_code(), $refused->get_error_data()]);
-        $this->assertStringEndsWith(': prospectus_file, fund_co2_intensity', $refused->get_error_message());
+        $this->assertStringEndsWith(': prospectus_file, previous_reports_url', $refused->get_error_message());
     }
 
     /**
@@ -784,11 +786,11 @@ final class FundDisclosureLogTest extends TestCase
     public function a_document_field_named_by_its_acf_key_is_refused_too(): void
     {
         FakeDisclosureWrite::$login = 'an-editor';
-        $request = new FakeRestRequest('PATCH', ['acf' => ['field_fund_savings_prospectus' => 102, 'field_fund_disclosure_stocks_fund_co2_intensity' => '1']]);
+        $request = new FakeRestRequest('PATCH', ['acf' => ['field_fund_savings_prospectus' => 102, 'field_fund_disclosure_stocks_previous_reports_url' => 'https://www.pensionikeskus.ee/new']]);
 
         $refused = tuleva_disclosure_rest_guard(null, [], $request);
 
-        $this->assertStringEndsWith(': prospectus_file, fund_co2_intensity', $refused->get_error_message());
+        $this->assertStringEndsWith(': prospectus_file, previous_reports_url', $refused->get_error_message());
     }
 
     /**

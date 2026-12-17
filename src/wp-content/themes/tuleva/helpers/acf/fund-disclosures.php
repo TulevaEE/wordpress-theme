@@ -4,15 +4,13 @@
  * fund has what.
  *
  * Covers the documents (prospectus, terms, key investor information, model portfolio,
- * investment report) and the figures disclosed beside them (CO2 intensity). A
- * disclosure's field name is identical on every fund page that carries it, so nothing
+ * investment report) and the link to earlier reports. A disclosure's field name is identical on every fund page that carries it, so nothing
  * downstream branches per fund — a publishing script or onboarding-service resolves
  * fund → page slug and disclosure → field name, and that is the whole mapping.
  *
  * What differs per fund is whether the field exists at all. TKF100 is a UCITS fund and
  * publishes a summary of investor rights and its own NAV procedure; the pension funds
- * publish neither, and TKF100 has no CO2 intensity figure because none is calculated
- * for it. A disclosure absent from a fund's scope has no field in wp-admin, no key in
+ * publish neither. A disclosure absent from a fund's scope has no field in wp-admin, no key in
  * that page's REST response, and renders nothing — which is a different thing from a
  * disclosure that applies but has not been supplied yet.
  *
@@ -136,16 +134,6 @@ function tuleva_fund_disclosure_catalogue(): array
             'instructions' => 'Archive of earlier investment reports, usually on pensionikeskus.ee.',
             'keys' => ['page_fund-savings.php' => 'field_fund_savings_previous_reports_url'],
         ],
-        // No fund page shows this figure any more (the SFDR art 3 policy, tuleva #1162); the
-        // field and its stored values stay until it is taken out of the scope table.
-        'fund_co2_intensity' => [
-            'label' => 'CO2 Intensity',
-            // Text, not number: the figure is kept verbatim and trailing zeros are
-            // significant — "133.80" must not collapse to "133.8".
-            'type' => 'text',
-            'instructions' => 'Weighted average carbon intensity, number only (e.g. "83.68"). Quarterly. Not shown on the fund pages.',
-            'keys' => ['page_fund-savings.php' => 'field_fund_savings_co2_intensity'],
-        ],
         'sustainability_risks_file' => [
             'label' => 'Sustainability Risk Policy',
             'type' => 'file',
@@ -187,7 +175,6 @@ function tuleva_fund_disclosure_scope(): array
         'key_investor_info_upcoming_file' => TULEVA_DISCLOSURE_OPTIONAL,
         'investment_report_file' => TULEVA_DISCLOSURE_REQUIRED,
         'previous_reports_url' => TULEVA_DISCLOSURE_OPTIONAL,
-        'fund_co2_intensity' => TULEVA_DISCLOSURE_REQUIRED,
     ];
 
     return [
@@ -209,8 +196,6 @@ function tuleva_fund_disclosure_scope(): array
             // TKF100 has no monthly report duty; the report job decides which funds get one.
             'investment_report_file' => TULEVA_DISCLOSURE_OPTIONAL,
             'previous_reports_url' => TULEVA_DISCLOSURE_OPTIONAL,
-            // fund_co2_intensity is deliberately absent: no CO2 intensity is calculated
-            // for TKF100.
         ],
         // Not a fund: the documents every fund page links, on one page so one update
         // reaches all four. nav_procedure_* here is the pension funds' shared procedure.
@@ -274,9 +259,9 @@ function tuleva_disclosure_source_post($post_id = null)
 }
 
 /**
- * The URL or figure to render for a disclosure, or '' when there is nothing to render: its field
- * is empty, or it is outside this fund's scope. The field is the only source, so an empty one
- * takes its row off the page, and a TKF100 page never shows a pension fund's CO2 figure.
+ * The URL to render for a disclosure, or '' when there is nothing to render: its field is empty,
+ * or it is outside this fund's scope. The field is the only source, so an empty one takes its row
+ * off the page.
  *
  * A document with an upcoming version is read with tuleva_fund_document() instead, which reads
  * both versions.

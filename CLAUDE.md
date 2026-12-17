@@ -17,8 +17,7 @@ Theme templates live in:
 ## Fund document updates (main recurring task)
 
 Tuleva has four funds. Their documents — prospectus, terms, key investor information,
-model portfolio, monthly investment report — plus the CO2 intensity figure (no longer shown,
-see below) are each an ACF field on that fund's page. Setting the field is the whole
+model portfolio, monthly investment report — are each an ACF field on that fund's page. Setting the field is the whole
 update, and clearing it takes the document off the page: no commit, no deploy. No template
 carries a document URL of its own, so an empty field shows no row.
 
@@ -48,21 +47,15 @@ nothing rendered, and no fallback to another fund's value.
 
 - TKF100 is a UCITS fund and carries a summary of investor rights and its own NAV
   procedure; the pension funds carry neither and share one NAV procedure document.
-- The pension funds carry `fund_co2_intensity`; TKF100 does not, because no CO2 intensity
-  is calculated for it. No page shows the figure any more (the SFDR art 3 policy,
-  TulevaEE/tuleva#1162). The field and its stored values stay until it is taken out of the
-  scope table, and until then it is still required, so emptying it is reported as a gap. In
-  its place TUK75, TUV100 and TKF100 say that their underlying funds apply an ESG filter, a
-  sentence in their templates; TUK00 says nothing, as no ESG filter is applied to it.
-
-The catalogue covers the CO2 figure alongside the documents because, while the fund pages
-showed it, it had the same problem: published on a cadence, and not the same set for every
-fund.
+- The fund pages show no CO2 intensity figure (the SFDR art 3 policy, TulevaEE/tuleva#1162,
+  in force from 17.12.2026), and there is no field for one. TUK75, TUV100 and TKF100 say that
+  their underlying funds apply an ESG filter, a sentence in their templates; TUK00 says
+  nothing, as no ESG filter is applied to it.
 
 Adding or removing a disclosure for a fund is an edit to the scope table, not to a
 template.
 
-**Gaps.** A required document or figure whose field is empty, and a prospectus, terms, NAV
+**Gaps.** A required document whose field is empty, and a prospectus, terms, NAV
 procedure or key investor information (current or upcoming), or an upcoming model portfolio, whose
 filename carries no readable effective date, are a page's
 gaps (`helpers/acf/fund-disclosure-gaps.php`). The page's edit screen lists them, and its REST

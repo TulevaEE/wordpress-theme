@@ -619,7 +619,7 @@ add_action('add_post_meta', 'tuleva_disclosure_note_restore_add', 10, 3);
 /**
  * The Documents box: each read-only field's value, then the change log.
  *
- * @param array<string, string> $locked field name => what it holds (a URL or a figure)
+ * @param array<string, string> $locked field name => what it holds (a URL)
  * @param list<array<string, string>> $log entries, oldest first, as stored
  */
 function tuleva_disclosure_panel(array $locked, array $log): string

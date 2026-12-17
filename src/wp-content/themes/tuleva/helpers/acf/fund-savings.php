@@ -127,9 +127,6 @@ acf_add_local_field_group(array (
             'instructions' => 'Comparison index (e.g., "100% MSCI ACWI (EUR)")',
             'required' => 0,
         ),
-        // fund_co2_intensity moved to the catalogue in helpers/acf/fund-disclosures.php,
-        // which scopes it to the three pension funds — no CO2 intensity is calculated for
-        // TKF100. Its key is pinned there for the day one is.
     ),
     'location' => array (
         array (
