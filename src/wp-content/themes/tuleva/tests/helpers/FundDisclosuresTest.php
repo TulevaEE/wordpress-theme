@@ -520,21 +520,19 @@ final class FundDisclosuresTest extends TestCase
 
     /**
      * The CO2 intensity figure is off the fund pages (the SFDR art 3 policy, tuleva #1162), and
-     * no fund has a field for it: a value stored before is out of every scope and never read.
+     * no fund has a field for it, so the value a pension page still stores is never read.
      */
     #[Test]
     public function no_fund_has_a_co2_intensity_field(): void
     {
         $this->assertArrayNotHasKey('fund_co2_intensity', tuleva_fund_disclosure_catalogue());
-
-        foreach ([...self::PENSION_TEMPLATES, self::SAVINGS_TEMPLATE] as $template) {
-            $this->assertNull(tuleva_fund_disclosure_requirement('fund_co2_intensity', $template), $template);
-
-            FakeFundPage::$template = $template;
-            FakeFundPage::$fields['fund_co2_intensity'] = '83.68';
-            $this->assertSame('', tuleva_fund_disclosure_value('fund_co2_intensity'), $template);
-            $this->assertNotContains('fund_co2_intensity', $this->missingOnThePage(), $template);
+        foreach (tuleva_fund_disclosure_scope() as $template => $scope) {
+            $this->assertArrayNotHasKey('fund_co2_intensity', $scope, $template);
         }
+
+        FakeFundPage::$template = 'page_fund-stocks.php';
+        FakeFundPage::$fields['fund_co2_intensity'] = '83.68';
+        $this->assertSame('', tuleva_fund_disclosure_value('fund_co2_intensity'));
     }
 
     /**

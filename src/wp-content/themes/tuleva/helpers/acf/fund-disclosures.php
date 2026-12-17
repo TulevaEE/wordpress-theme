@@ -4,15 +4,16 @@
  * fund has what.
  *
  * Covers the documents (prospectus, terms, key investor information, model portfolio,
- * investment report) and the link to earlier reports. A disclosure's field name is identical on every fund page that carries it, so nothing
- * downstream branches per fund — a publishing script or onboarding-service resolves
- * fund → page slug and disclosure → field name, and that is the whole mapping.
+ * investment report) and the link to earlier reports. A disclosure's field name is
+ * identical on every fund page that carries it, so nothing downstream branches per fund
+ * — a publishing script or onboarding-service resolves fund → page slug and disclosure →
+ * field name, and that is the whole mapping.
  *
  * What differs per fund is whether the field exists at all. TKF100 is a UCITS fund and
  * publishes a summary of investor rights and its own NAV procedure; the pension funds
- * publish neither. A disclosure absent from a fund's scope has no field in wp-admin, no key in
- * that page's REST response, and renders nothing — which is a different thing from a
- * disclosure that applies but has not been supplied yet.
+ * publish neither. A disclosure absent from a fund's scope has no field in wp-admin, no
+ * key in that page's REST response, and renders nothing — which is a different thing
+ * from a disclosure that applies but has not been supplied yet.
  *
  * The documents that are the same for every fund (sustainability, adverse impacts,
  * remuneration, the pension funds' NAV procedure) are fields too, on one page of their own,
@@ -228,7 +229,7 @@ function tuleva_fund_disclosure_applies(string $name, ?string $template = null):
  * What ACF holds for a disclosure, as a string. No fallback, no scope check.
  *
  * Only '' means "nothing stored". A truthiness test would read the string "0" as
- * absent, and a disclosure is a published figure, not a flag.
+ * absent, and a disclosure is a published value, not a flag.
  */
 function tuleva_disclosure_stored_value(string $name, $post_id = null): string
 {

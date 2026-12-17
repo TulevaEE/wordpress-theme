@@ -17,9 +17,10 @@ Theme templates live in:
 ## Fund document updates (main recurring task)
 
 Tuleva has four funds. Their documents — prospectus, terms, key investor information,
-model portfolio, monthly investment report — are each an ACF field on that fund's page. Setting the field is the whole
-update, and clearing it takes the document off the page: no commit, no deploy. No template
-carries a document URL of its own, so an empty field shows no row.
+model portfolio, monthly investment report — are each an ACF field on that fund's page.
+Setting the field is the whole update, and clearing it takes the document off the page: no
+commit, no deploy. No template carries a document URL of its own, so an empty field shows
+no row.
 
 Field names are identical on every fund page that carries the field, so nothing
 downstream branches per fund: fund → page slug, document → field name.
