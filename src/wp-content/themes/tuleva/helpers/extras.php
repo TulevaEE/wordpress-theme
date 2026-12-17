@@ -322,6 +322,15 @@ function print_funds_js()
         echo '</script>';
     }
 
+    // The calculator models the II pillar stocks fund, so it compares with that fund's ongoing
+    // charges, as the percentage it shows beside the result: ten-thousandths of a percent to a fraction.
+    $tuleva_fee = tuleva_fund_printed_ongoing_charges(TULEVA_FUND_ISINS['TUK75']);
+    if ($tuleva_fee !== null) {
+        echo '<script type="text/javascript">';
+        echo 'var calculatorTulevaFee = ' . json_encode($tuleva_fee['tenThousandths'] / 1000000) . ';';
+        echo '</script>';
+    }
+
     $data = get_funds_from_api();
 
     if (empty($data)) {
@@ -564,18 +573,6 @@ function term_link_domain_fix($term_link) {
     return $fixed_url;
 }
 add_filter('term_link', 'term_link_domain_fix', 20);
-
-function force_valid_domain_redirect() {
-    $valid_domain = parse_url(WP_SITEURL, PHP_URL_HOST);
-    $current_host_without_port = explode(':', $_SERVER['HTTP_HOST'])[0];
-
-    if ($current_host_without_port !== $valid_domain) {
-        $protocol = is_ssl() ? 'https://' : 'http://';
-        wp_redirect($protocol . $valid_domain . $_SERVER['REQUEST_URI'], 301);
-        exit;
-    }
-}
-//add_action('template_redirect', 'force_valid_domain_redirect');
 
 function blog_pagination() {
     if( is_singular() )

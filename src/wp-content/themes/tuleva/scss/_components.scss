@@ -1214,6 +1214,10 @@
 
     &__content {
         margin: 0 0 3rem 3rem;
+
+        > :last-child {
+            margin-bottom: 0;
+        }
     }
 
     .custom-control-indicator {

@@ -817,14 +817,15 @@ final class FundDisclosureLogTest extends TestCase
     }
 
     /**
-     * What the REST writers' calls need: read pages and media, upload a PDF, update a page
-     * someone else wrote, published or, the shared documents page, private. And
+     * What the REST writers' calls need: read pages and media, upload a PDF and delete one the
+     * account uploaded itself, update a page someone else wrote, published or, the shared
+     * documents page, private. And
      * unfiltered_html, which every Editor has: without it WordPress runs the stored page body
      * and title through kses on each update, even one that sets only fields, and strips what
      * it does not allow.
      */
     #[Test]
-    public function the_writer_role_may_update_pages_private_ones_too_upload_media_and_write_the_fields(): void
+    public function the_writer_role_may_update_pages_private_ones_too_upload_and_delete_its_own_media_and_write_the_fields(): void
     {
         tuleva_register_disclosure_writer_role();
 
@@ -832,6 +833,7 @@ final class FundDisclosureLogTest extends TestCase
             ['name' => 'Fund document writer', 'capabilities' => [
                 'read' => true,
                 'upload_files' => true,
+                'delete_posts' => true,
                 'edit_pages' => true,
                 'edit_others_pages' => true,
                 'edit_published_pages' => true,

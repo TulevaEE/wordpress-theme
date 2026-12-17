@@ -114,6 +114,55 @@ final class SeoTest extends TestCase
     }
 
     #[Test]
+    public function sendsARequestOnTheHostingServersNameToTheSitesOwnHost(): void
+    {
+        $this->assertSame(
+            'https://tuleva.ee/?page_id=21201',
+            tuleva_canonical_host_url('https://tuleva.ee', 'server-1.hosting.example', '/?page_id=21201')
+        );
+        $this->assertSame(
+            'https://tuleva.ee/iii-sammas/',
+            tuleva_canonical_host_url('https://tuleva.ee', '192.0.2.48:443', '/iii-sammas/')
+        );
+        $this->assertSame(
+            'https://tuleva.ee/',
+            tuleva_canonical_host_url('https://tuleva.ee', '', '/')
+        );
+    }
+
+    #[Test]
+    public function leavesARequestOnTheSitesOwnHostAlone(): void
+    {
+        $this->assertNull(tuleva_canonical_host_url('https://tuleva.ee', 'tuleva.ee', '/iii-sammas/'));
+        $this->assertNull(tuleva_canonical_host_url('https://tuleva.ee', 'Tuleva.EE:443', '/en/'));
+        $this->assertNull(tuleva_canonical_host_url('http://localhost:8880', 'localhost:8880', '/'));
+        $this->assertNull(tuleva_canonical_host_url('https://Tuleva.ee', 'tuleva.ee', '/iii-sammas/'));
+    }
+
+    #[Test]
+    public function buildsTheTargetFromTheHomeHostAndTheRequestedPathAlone(): void
+    {
+        $this->assertSame(
+            'https://tuleva.ee/iii-sammas/',
+            tuleva_canonical_host_url('https://Tuleva.ee', 'server-1.hosting.example', '/iii-sammas/')
+        );
+        $this->assertSame(
+            'https://tuleva.ee/en/iii-sammas/',
+            tuleva_canonical_host_url('https://tuleva.ee/en', 'server-1.hosting.example', '/en/iii-sammas/')
+        );
+        $this->assertSame(
+            'https://tuleva.ee/',
+            tuleva_canonical_host_url('https://tuleva.ee', 'server-1.hosting.example', 'http://elsewhere.example/x')
+        );
+    }
+
+    #[Test]
+    public function redirectsNowhereWhenTheHomeUrlHasNoHost(): void
+    {
+        $this->assertNull(tuleva_canonical_host_url('', 'server-1.hosting.example', '/a'));
+    }
+
+    #[Test]
     public function rendersAnyOtherImageAsBefore(): void
     {
         $url = 'https://tuleva.ee/wp-content/uploads/2018/04/founding-members@2x.jpg';

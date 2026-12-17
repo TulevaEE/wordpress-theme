@@ -9,7 +9,7 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-12-01T10:21:42+00:00\n"
+"POT-Creation-Date: 2026-12-01T15:58:59+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 
@@ -313,7 +313,7 @@ msgstr ""
 
 #: templates/child-savings-content.php:31
 #: templates/components/front-hero/calculator.php:31
-#: templates/components/third-pillar-calculator.php:109
+#: templates/components/third-pillar-calculator.php:106
 msgid "&euro;/month"
 msgstr ""
 
@@ -326,6 +326,14 @@ msgstr ""
 #: templates/child-savings-content.php:46
 #: templates/company-savings-content.php:37
 #: templates/components/second-pillar-246-hero.php:53
+#: templates/components/third-pillar-calculator.php:31
+#: templates/components/third-pillar-calculator.php:47
+#: templates/components/third-pillar-calculator.php:67
+#: templates/components/third-pillar-calculator.php:78
+#: templates/components/third-pillar-calculator.php:97
+#: templates/components/third-pillar-calculator.php:115
+#: templates/components/third-pillar-calculator.php:137
+#: templates/components/third-pillar-calculator.php:148
 #: templates/second-pillar-246-content.php:24
 msgid "More information"
 msgstr ""
@@ -473,10 +481,11 @@ msgstr ""
 msgid "Over <strong>%s</strong> people save with Tuleva"
 msgstr ""
 
-#: templates/child-savings-content.php:142
-#: templates/company-savings-content.php:127
-#: templates/savings-fund-landing-content.php:150
-msgid "Fee <strong>0.28%</strong> per year, no extra charges"
+#: templates/child-savings-content.php:144
+#: templates/company-savings-content.php:137
+#: templates/savings-fund-landing-content.php:154
+#, php-format
+msgid "Fee <strong>%s</strong> per year, no extra charges"
 msgstr ""
 
 #: templates/child-savings-content.php:152
@@ -587,8 +596,9 @@ msgstr ""
 msgid "How much does saving cost and what amount can I start with?"
 msgstr ""
 
-#: templates/child-savings-content.php:201
-msgid "The fund's ongoing charges are 0.28% per year. There are no entry, exit, performance, management, currency exchange or other fees on top of that. Opening an account is free."
+#: templates/child-savings-content.php:205
+#, php-format
+msgid "The fund's ongoing charges are %s per year. There are no entry, exit, performance, management, currency exchange or other fees on top of that. Opening an account is free."
 msgstr ""
 
 #: templates/child-savings-content.php:202
@@ -599,8 +609,9 @@ msgstr ""
 msgid "How does this differ from LHV's Kasvukonto and Swedbank's child products?"
 msgstr ""
 
-#: templates/child-savings-content.php:208
-msgid "LHV's Kasvukonto is a platform where you choose yourself which fund your child's money is invested in. There are many options, both good and worse ones, and you have to pick the right fund yourself. Tuleva's Additional Investment Fund has just one fund, a broad-based index fund with a fee of 0.28% per year, and we stand behind it."
+#: templates/child-savings-content.php:214
+#, php-format
+msgid "LHV's Kasvukonto is a platform where you choose yourself which fund your child's money is invested in. There are many options, both good and worse ones, and you have to pick the right fund yourself. Tuleva's Additional Investment Fund has just one fund, a broad-based index fund with a fee of %s per year, and we stand behind it."
 msgstr ""
 
 #: templates/child-savings-content.php:209
@@ -869,8 +880,9 @@ msgstr ""
 msgid "A low fee"
 msgstr ""
 
-#: templates/company-savings-content.php:73
-msgid "A fund fee of 0.28% a year, with no purchase, sale or other extra fees."
+#: templates/company-savings-content.php:81
+#, php-format
+msgid "A fund fee of %s a year, with no purchase, sale or other extra fees."
 msgstr ""
 
 #: templates/company-savings-content.php:79
@@ -945,8 +957,9 @@ msgstr ""
 msgid "With a bank or broker, you choose the ETF yourself and place the orders yourself. To trade on an exchange, a company needs an LEI code, which costs 50–100 euros a year. Some providers also charge transaction or custody fees. The ETF's own fee may be lower than our fund's."
 msgstr ""
 
-#: templates/company-savings-content.php:160
-msgid "The Tuleva Additional Investment Fund is a single broad-based index fund with a fee of 0.28% a year. You buy units directly from us, so you do not need an LEI code. We charge no fees for buying, selling or holding units. For example, on 10,000 euros the fund fee is 28 euros a year, which is less than the LEI code alone."
+#: templates/company-savings-content.php:172
+#, php-format
+msgid "The Tuleva Additional Investment Fund is a single broad-based index fund with a fee of %1$s a year. You buy units directly from us, so you do not need an LEI code. We charge no fees for buying, selling or holding units. For example, on 10,000 euros the fund fee is %2$s euros a year, which is less than the LEI code alone."
 msgstr ""
 
 #: templates/company-savings-content.php:165
@@ -1080,7 +1093,7 @@ msgid "years"
 msgstr ""
 
 #: templates/components/front-hero/calculator.php:23
-#: templates/components/third-pillar-calculator.php:98
+#: templates/components/third-pillar-calculator.php:95
 msgid "Gross salary"
 msgstr ""
 
@@ -1143,8 +1156,9 @@ msgstr ""
 msgid "Tuleva World Stocks Pension Fund"
 msgstr ""
 
-#: templates/components/front-hero/calculator.php:139
-msgid "0.28% per year"
+#: templates/components/front-hero/calculator.php:141
+#, php-format
+msgid "%s per year"
 msgstr ""
 
 #: templates/components/fund-bonds-details.php:4
@@ -1889,7 +1903,7 @@ msgid "issued a licence to Tuleva fund manager and controls that our everyday op
 msgstr ""
 
 #: templates/components/modal-security.php:43
-msgid "Swedbank"
+msgid "SEB"
 msgstr ""
 
 #: templates/components/modal-security.php:46
@@ -2067,7 +2081,7 @@ msgstr ""
 
 #: templates/components/second-pillar-payment-rate-calculator.php:59
 #: templates/components/third-pillar-calculator.php:65
-#: templates/components/third-pillar-calculator.php:138
+#: templates/components/third-pillar-calculator.php:135
 msgid "Yearly gain from income tax"
 msgstr ""
 
@@ -2098,7 +2112,7 @@ msgstr ""
 #: templates/components/third-pillar-calculator.php:23
 #: templates/components/third-pillar-calculator.php:39
 #: templates/components/third-pillar-calculator.php:55
-#: templates/components/third-pillar-calculator.php:127
+#: templates/components/third-pillar-calculator.php:124
 msgid "&euro;/year"
 msgstr ""
 
@@ -2119,7 +2133,7 @@ msgid "Gifts and donations, education costs, including kindergarten fees. Limite
 msgstr ""
 
 #: templates/components/third-pillar-calculator.php:68
-#: templates/components/third-pillar-calculator.php:141
+#: templates/components/third-pillar-calculator.php:138
 msgid "The declaration of income for this year will start on February 15 next year. Remember that you cannot get more income tax back than you paid this year."
 msgstr ""
 
@@ -2128,37 +2142,29 @@ msgid "Contribute up to"
 msgstr ""
 
 #: templates/components/third-pillar-calculator.php:79
-#: templates/components/third-pillar-calculator.php:152
+#: templates/components/third-pillar-calculator.php:149
 msgid "Contributions to the III pillar are subject to an income tax discount of up to 15% of taxable income in Estonia, but not more than 6000&nbsp;€/year"
 msgstr ""
 
 #: templates/components/third-pillar-calculator.php:88
-#: templates/components/third-pillar-calculator.php:161
+#: templates/components/third-pillar-calculator.php:158
 msgid "Make a III pillar payment"
 msgstr ""
 
-#: templates/components/third-pillar-calculator.php:92
-msgid "Making a payment is <strong>free</strong> and takes only 2 minutes."
-msgstr ""
-
-#: templates/components/third-pillar-calculator.php:101
+#: templates/components/third-pillar-calculator.php:98
 msgid "Your monthly gross salary (before tax). Including parental benefits, unemployment insurance benefits, sickness benefits, pension, etc."
 msgstr ""
 
-#: templates/components/third-pillar-calculator.php:116
+#: templates/components/third-pillar-calculator.php:113
 msgid "Other gross income"
 msgstr ""
 
-#: templates/components/third-pillar-calculator.php:119
+#: templates/components/third-pillar-calculator.php:116
 msgid "Yearly gross income taxed at 22% including rental, Airbnb, interest, income from the sale of securities or other assets; dividends taxed at 7%; and II/III pillar pension payments at 10% or 22%."
 msgstr ""
 
-#: templates/components/third-pillar-calculator.php:149
+#: templates/components/third-pillar-calculator.php:146
 msgid "Contribute monthly up to"
-msgstr ""
-
-#: templates/components/third-pillar-calculator.php:165
-msgid "Setting up a recurring III pillar payment is <strong>free</strong> and takes only 2&nbsp;minutes."
 msgstr ""
 
 #: templates/footer/beacon-toggle-help.php:3
@@ -2461,8 +2467,9 @@ msgstr ""
 msgid "Low fee"
 msgstr ""
 
-#: templates/savings-fund-landing-content.php:37
-msgid "The fund's fee is 0.28% per year, with no purchase, sale, or other extra charges."
+#: templates/savings-fund-landing-content.php:39
+#, php-format
+msgid "The fund's fee is %s per year, with no purchase, sale, or other extra charges."
 msgstr ""
 
 #: templates/savings-fund-landing-content.php:38
@@ -2871,9 +2878,14 @@ msgstr ""
 msgid "An ETF is an index fund traded on an exchange. You choose the fund yourself and place the orders yourself. Depending on the provider there may be transaction fees, and a company needs an LEI code to trade on an exchange."
 msgstr ""
 
-#: templates/savings-fund-landing-content.php:285
+#: templates/savings-fund-landing-content.php:295
 #, php-format
-msgid "It usually makes sense to start with the II and III pillar, because there you also gain on taxes. The fee of all Tuleva funds is 0.28%% a year. You can compare the fees of other funds %s."
+msgid "It usually makes sense to start with the II and III pillar, because there you also gain on taxes. The fee of all Tuleva funds is %1$s a year. You can compare the fees of other funds %2$s."
+msgstr ""
+
+#: templates/savings-fund-landing-content.php:301
+#, php-format
+msgid "It usually makes sense to start with the II and III pillar, because there you also gain on taxes. The fees of Tuleva funds are %1$s–%2$s a year. You can compare the fees of other funds %3$s."
 msgstr ""
 
 #: templates/savings-fund-landing-content.php:286

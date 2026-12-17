@@ -204,6 +204,12 @@ $(document).ready(function ($) {
                 return false;
             });
             calculateThirdPillarSavings();
+
+            // In the hero the income field takes the focus on arrival, as on the II pillar landing pages
+            var salary = document.querySelector('.third-pillar-hero #yearlyWage, .third-pillar-hero #monthlyWage');
+            if (salary && window.initSalaryArrivalFocus) {
+                window.initSalaryArrivalFocus(salary);
+            }
         },
         calculateSecondPillarPaymentRate = function () {
             var $calculator = $('.second-pillar-payment-rate-calculator');
