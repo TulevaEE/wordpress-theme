@@ -6,8 +6,8 @@ $countdown_end = get_third_pillar_countdown_if_active();
 <section id="<?php the_sub_field('component_id'); ?>" class="hero third-pillar-hero d-flex flex-column">
     <div class="container my-auto">
         <div class="row align-items-center gy-5 gy-sm-6 gx-xl-5">
-            <div class="col-lg-6 text-center text-lg-start text-navy">
-                <h1 class="mb-4"><?php the_sub_field('heading'); ?></h1>
+            <div class="col-lg-6 text-center text-lg-start text-navy third-pillar-hero__text">
+                <h1><?php the_sub_field('heading'); ?></h1>
 
                 <?php
                 if ($countdown_end) {
