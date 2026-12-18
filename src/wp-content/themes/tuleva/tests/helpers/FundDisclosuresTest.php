@@ -518,31 +518,20 @@ final class FundDisclosuresTest extends TestCase
         );
     }
 
-    #[Test]
-    public function tkf100_has_no_co2_intensity_and_the_pension_funds_do(): void
-    {
-        foreach (self::PENSION_TEMPLATES as $template) {
-            $this->assertSame(
-                TULEVA_DISCLOSURE_REQUIRED,
-                tuleva_fund_disclosure_requirement('fund_co2_intensity', $template)
-            );
-        }
-
-        $this->assertNull(
-            tuleva_fund_disclosure_requirement('fund_co2_intensity', self::SAVINGS_TEMPLATE),
-            'No CO2 intensity is calculated for TKF100; the figure must not be scoped to its page'
-        );
-    }
-
     /**
-     * A pension fund's figure is never read on the TKF100 page.
+     * The CO2 intensity figure is off the fund pages (the SFDR art 3 policy, tuleva #1162), and
+     * no fund has a field for it, so the value a pension page still stores is never read.
      */
     #[Test]
-    public function the_savings_page_reads_no_co2_figure_while_it_is_out_of_scope(): void
+    public function no_fund_has_a_co2_intensity_field(): void
     {
-        FakeFundPage::$template = self::SAVINGS_TEMPLATE;
-        FakeFundPage::$fields['fund_co2_intensity'] = '83.68';
+        $this->assertArrayNotHasKey('fund_co2_intensity', tuleva_fund_disclosure_catalogue());
+        foreach (tuleva_fund_disclosure_scope() as $template => $scope) {
+            $this->assertArrayNotHasKey('fund_co2_intensity', $scope, $template);
+        }
 
+        FakeFundPage::$template = 'page_fund-stocks.php';
+        FakeFundPage::$fields['fund_co2_intensity'] = '83.68';
         $this->assertSame('', tuleva_fund_disclosure_value('fund_co2_intensity'));
     }
 
@@ -583,14 +572,14 @@ final class FundDisclosuresTest extends TestCase
     }
 
     /**
-     * Nothing in the theme's PHP or JavaScript but the field catalogue names the CO2 figure, so
-     * setting the field cannot put it back on a page.
+     * Nothing in the theme's PHP or JavaScript names the CO2 figure, so a value stored before
+     * cannot put it back on a page.
      */
     #[Test]
-    public function nothing_but_the_field_catalogue_reads_the_co2_figure(): void
+    public function nothing_in_the_theme_reads_the_co2_figure(): void
     {
         $theme = realpath(__DIR__ . '/../..');
-        $skipped = ['tests', 'vendor', 'node_modules', 'helpers/acf'];
+        $skipped = ['tests', 'vendor', 'node_modules'];
         $tree = new RecursiveCallbackFilterIterator(
             new RecursiveDirectoryIterator($theme, FilesystemIterator::SKIP_DOTS),
             fn(SplFileInfo $file) => !in_array(substr($file->getPathname(), strlen($theme) + 1), $skipped, true)
@@ -603,6 +592,7 @@ final class FundDisclosuresTest extends TestCase
         }
 
         $this->assertContains('templates/components/fund-bonds-details.php', $files);
+        $this->assertContains('helpers/acf/fund-disclosures.php', $files);
         $this->assertContains('functions.php', $files);
         foreach ($files as $file) {
             $code = (string) file_get_contents("$theme/$file");
@@ -650,7 +640,7 @@ final class FundDisclosuresTest extends TestCase
     }
 
     #[Test]
-    public function a_text_disclosure_is_not_given_file_field_settings(): void
+    public function a_link_disclosure_is_not_given_file_field_settings(): void
     {
         $fields = [];
 
@@ -658,8 +648,8 @@ final class FundDisclosuresTest extends TestCase
             $fields[$field['name']] = $field;
         }
 
-        $this->assertSame('text', $fields['fund_co2_intensity']['type']);
-        $this->assertArrayNotHasKey('mime_types', $fields['fund_co2_intensity']);
+        $this->assertSame('url', $fields['previous_reports_url']['type']);
+        $this->assertArrayNotHasKey('mime_types', $fields['previous_reports_url']);
         $this->assertSame('pdf', $fields['prospectus_file']['mime_types']);
     }
 
@@ -811,10 +801,10 @@ final class FundDisclosuresTest extends TestCase
             'investment_report_file' => 'https://tuleva.ee/report.pdf',
         ];
 
-        // key_investor_info_file and fund_co2_intensity are required and unset; the two
-        // upcoming documents and previous_reports_url are optional and unset.
+        // key_investor_info_file is required and unset; the two upcoming documents and
+        // previous_reports_url are optional and unset.
         $this->assertSame(
-            ['key_investor_info_file', 'fund_co2_intensity'],
+            ['key_investor_info_file'],
             $this->missingOnThePage()
         );
     }
@@ -1053,17 +1043,17 @@ final class FundDisclosuresTest extends TestCase
     }
 
     /**
-     * A disclosure is a published figure, not a flag, so "0" is a value. It is not a
-     * plausible carbon intensity, but one check decides every disclosure.
+     * A disclosure is a published value, not a flag, so "0" is a value. It is not a plausible
+     * document, but one check decides every disclosure.
      */
     #[Test]
     public function a_stored_zero_is_a_value_and_not_an_absence(): void
     {
         FakeFundPage::$template = 'page_fund-stocks.php';
-        FakeFundPage::$fields['fund_co2_intensity'] = '0';
+        FakeFundPage::$fields['key_investor_info_file'] = '0';
 
-        $this->assertSame('0', tuleva_fund_disclosure_value('fund_co2_intensity'));
-        $this->assertNotContains('fund_co2_intensity', $this->missingOnThePage());
+        $this->assertSame('0', tuleva_fund_disclosure_value('key_investor_info_file'));
+        $this->assertNotContains('key_investor_info_file', $this->missingOnThePage());
     }
 
     /**
@@ -1092,7 +1082,6 @@ final class FundDisclosuresTest extends TestCase
             'model_portfolio_file' => 'https://tuleva.ee/wp-content/uploads/2026/08/Mudelportfell-avalikustamiseks-19.08.2026-seisuga.pdf',
             'key_investor_info_file' => 'https://tuleva.ee/wp-content/uploads/2026/03/Pohiteave-TUK75-kehtib-alates-19.03.2026-.pdf',
             'investment_report_file' => 'https://tuleva.ee/wp-content/uploads/2026/10/tuleva-maailma-aktsiate-pensionifondi-investeeringute-aruanne-2026-09.pdf',
-            'fund_co2_intensity' => '83.68',
         ];
         FakeFundPage::$pages[TULEVA_SHARED_DOCUMENTS_TEMPLATE] = [self::SHARED_PAGE];
         FakeFundPage::$page_fields[self::SHARED_PAGE] = [

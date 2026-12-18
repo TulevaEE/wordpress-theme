@@ -1,7 +1,7 @@
 <?php
 /**
- * What a fund page is missing: a required document or figure whose field is empty, and a document
- * whose filename carries no effective date the page can read. Shown on the page's edit screen and
+ * What a fund page is missing: a required document whose field is empty, and a document whose
+ * filename carries no effective date the page can read. Shown on the page's edit screen and
  * in its REST answer as `tuleva_disclosure_gaps`, which onboarding-service checks every morning.
  *
  * A fund page shows the documents every fund links from the shared documents page, so its gaps
