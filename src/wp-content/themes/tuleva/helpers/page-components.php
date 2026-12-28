@@ -38,3 +38,35 @@ function page_has_its_own_call_to_action(): bool {
         || current_page_has_component('second_pillar_payment_rate_hero')
         || components_lead_with_layout(current_page_components(), 'third_pillar_hero');
 }
+
+/**
+ * III pillar and Täiendav Kogumisfond pages: the visitor has already picked another product, so
+ * the header does not send them to the II pillar. A new page on either product that uses a
+ * general template needs its slug here, in both languages.
+ */
+function page_is_about_another_product(): bool {
+    return is_page_template([
+        'page_fund-third.php',
+        'page_savings-fund-landing.php',
+        'page_child-savings.php',
+        'page_company-savings.php',
+        'page_fund-savings.php',
+    ]) || is_page([
+        'iii-samba-sissemakse-info',
+        'iii-samba-valjamaksete-info',
+        'iii-sammas-kindlustusleping',
+        'iii-sammas-juhend',
+        'iii-sammas-faq',
+        'otse-palgast-iii-sambasse',
+        'kingitus',
+        'tooandjapension',
+        'iii-pillar-contributions',
+        'iii-pillar-contributions-info',
+        'iii-pillar-contributions-info-2-2',
+        'iii-pillar-withdrawals',
+        'iii-pillar-instructions',
+        'occupational-pension',
+        'kogumisfondi-sissemaksed',
+        'taiendava-kogumisfondi-osakute-parimise-juhend',
+    ]);
+}
