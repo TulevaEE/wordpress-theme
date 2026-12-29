@@ -18,7 +18,7 @@ $grossIncomeModalLink = match (ICL_LANGUAGE_CODE) {
                         </label>
                         <div class="col-sm-6 col-lg-7 col-xl-6">
                             <div class="input-group input-group-lg">
-                                <input type="text" class="form-control text-end" id="yearlyWage"
+                                <input type="text" data-1p-ignore class="form-control text-end" id="yearlyWage"
                                        value="24000" inputmode="decimal" autocomplete="off">
                                 <span class="input-group-text"><?php _e('&euro;/year', TEXT_DOMAIN); ?></span>
                             </div>
@@ -34,7 +34,7 @@ $grossIncomeModalLink = match (ICL_LANGUAGE_CODE) {
                         </label>
                         <div class="col-sm-6 col-lg-7 col-xl-6">
                             <div class="input-group input-group-lg">
-                                <input type="text" class="form-control text-end" id="wageDeduction"
+                                <input type="text" data-1p-ignore class="form-control text-end" id="wageDeduction"
                                        inputmode="decimal" placeholder="0" autocomplete="off">
                                 <span class="input-group-text"><?php _e('&euro;/year', TEXT_DOMAIN); ?></span>
                             </div>
@@ -50,7 +50,7 @@ $grossIncomeModalLink = match (ICL_LANGUAGE_CODE) {
                         </label>
                         <div class="col-sm-6 col-lg-7 col-xl-6">
                             <div class="input-group input-group-lg">
-                                <input type="text" class="form-control text-end" id="taxReliefs" max="1200"
+                                <input type="text" data-1p-ignore class="form-control text-end" id="taxReliefs" max="1200"
                                        placeholder="0" inputmode="decimal" autocomplete="off">
                                 <span class="input-group-text"><?php _e('&euro;/year', TEXT_DOMAIN); ?></span>
                             </div>
@@ -100,7 +100,7 @@ $grossIncomeModalLink = match (ICL_LANGUAGE_CODE) {
                         </label>
                         <div class="col-sm-6 col-lg-7 col-xl-6">
                             <div class="input-group input-group-lg">
-                                <input type="text" class="form-control text-end" id="monthlyWage"
+                                <input type="text" data-1p-ignore class="form-control text-end" id="monthlyWage"
                                        value="2000" inputmode="decimal" autocomplete="off">
                                 <span class="input-group-text" style="min-width: 110px">
                                     <?php _e('&euro;/month', TEXT_DOMAIN); ?>
@@ -118,7 +118,7 @@ $grossIncomeModalLink = match (ICL_LANGUAGE_CODE) {
                         </label>
                         <div class="col-sm-6 col-lg-7 col-xl-6">
                             <div class="input-group input-group-lg">
-                                <input type="text" class="form-control text-end" id="wageAddition"
+                                <input type="text" data-1p-ignore class="form-control text-end" id="wageAddition"
                                        inputmode="decimal" placeholder="0" autocomplete="off">
                                 <span class="input-group-text" style="min-width: 110px">
                                     <?php _e('&euro;/year', TEXT_DOMAIN); ?>
