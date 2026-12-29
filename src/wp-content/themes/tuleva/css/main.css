@@ -18858,7 +18858,11 @@ body {
 }
 .third-pillar-hero h1, .third-pillar-hero .h1 {
   text-wrap: balance;
-  margin-bottom: 3rem;
+}
+@media (min-width: 992px) {
+  .third-pillar-hero h1:has(+ .counter-small), .third-pillar-hero .h1:has(+ .counter-small) {
+    margin-bottom: 3rem;
+  }
 }
 .third-pillar-hero .third-pillar-hero__text .counter-small {
   margin-bottom: 1.5rem !important;
