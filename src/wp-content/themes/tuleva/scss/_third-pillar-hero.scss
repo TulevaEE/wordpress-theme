@@ -23,7 +23,14 @@
 
     h1 {
         text-wrap: balance;
-        margin-bottom: 3rem;
+    }
+
+    // More room under the heading only on a desktop while the year-end timer sits under it.
+    // Without the timer the lead follows at the usual heading gap
+    @include media-breakpoint-up(lg) {
+        h1:has(+ .counter-small) {
+            margin-bottom: 3rem;
+        }
     }
 
     // Year-end countdown under the heading, the deadline line close below it. On a phone the
